@@ -2,11 +2,11 @@
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#1-administrative-daten)
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#3-datenmanagement) 
-3.1.  [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)
-3.2.  [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)
+3.1. [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)
+3.2. [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)
 3.3. [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#33-datendokumentation-und-metadaten-erstellen)
 3.4. [Data Sharing](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#34-data-sharing)
-
+ 
 ***
 
 ## 1. Administrative Daten
@@ -34,9 +34,48 @@ Datum der Erstellung/Änderung DMP, Version | <dd-mmm-yyyy, Version 1.0>
 ***
 
 ## 2. Verantwortlichkeiten (Kontaktdaten)
+
+<b id="docs-internal-guid-9fdb7b68-7fff-1628-0f6d-03836a2b50f7" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: -5.4pt;">
+
+Rolle | Name / Kontaktdaten | Kommentar
+-- | -- | --
+Forscher, |   |  
+DIZ, optional |   |  
+Datenmanager |   | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Externe Partner |   |  
+
+</div></b>
+
+***
+
 ## 3. Datenmanagement
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
+
+#### A. Beschreibung der zu erhebenden Forschungsdaten
+Voraussetzung: Einverständniserklärungen…
+Folgende Variablen werden erhoben:
+Die Forschungsdaten werden erfasst über …
+Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+
+#### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
+Transkription, Bereinigung, Anonymisierung
+Die statistische Analyse erfolgt mit …
+
+
+#### C. Maßnahmen zur Qualitätssicherung
+Die Qualität der Daten wird überprüft auf … mittels …
+
 ### 3.2. Datenspeicherung und Datenzugriff
+
+#### A. Datenorganisation inklusive Versionierung
+#### B. Datenerhaltung (inkl. Speicherung und Backup)
+#### C. Zugriffssicherheit
+
 ### 3.3. Datendokumentation und Metadaten erstellen
+
+
 ### 3.4. Data Sharing
+#### A. Publikation, Verfügbarmachung der Daten
+#### B. Langzeitarchivierung
+
 
