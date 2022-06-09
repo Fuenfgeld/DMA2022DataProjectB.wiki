@@ -1,8 +1,3 @@
-## Inhaltsverzeichnis
-
-* [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#1-administrative-daten)
-* [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#1-administrative-daten)
-* [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#1-administrative-daten)
 
 ## 1. Administrative Daten
 ## 2. Verantwortlichkeiten (Kontaktdaten)
