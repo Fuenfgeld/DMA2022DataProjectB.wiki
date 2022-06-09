@@ -80,7 +80,7 @@ Die Qualität der Daten wird überprüft auf … mittels …
 #### C. Zugriffssicherheit
 
 
-##Beispielhafte Ausarbeitung des Punktes 3.2 (tatsächliche Ausgestaltung muss erarbeitet werden): 
+## Beispielhafte Ausarbeitung des Punktes 3.2 (tatsächliche Ausgestaltung muss erarbeitet werden): 
 Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
  
 Schreibzugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
@@ -102,7 +102,7 @@ Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
 
-##Fragen: 
+## Fragen: 
 - was ist das HLZ?
 - erfolgen irgendwelche Sicherungsmaßnahmen von Seiten Herrn Fünfgelds?
 
