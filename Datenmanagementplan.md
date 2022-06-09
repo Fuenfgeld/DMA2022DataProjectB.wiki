@@ -27,7 +27,7 @@ Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das
 Zu beachtende Vorgaben von Dritten, optional |  
 Geplantes Publikationsdatum / Zeitraum der Datenpublikation |  
 Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) |  
-Datum der Erstellung/Änderung DMP, Version | <dd-mmm-yyyy, Version 1.0>
+Datum der Erstellung/Änderung DMP, Version | <2022-06-09, Version 1.0>
 
 </div></b>
 
