@@ -49,12 +49,18 @@ Externe Partner |   |  
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
-Voraussetzung: Einverständniserklärungen…
 
 Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
-Folgende Tabellen und Variablen werden für die Analyse verwenden:
+
 
 ToDO
+Folgende Tabellen werden für die Analyse verwenden:
+1. [Patients](https://drive.google.com/drive/u/1/folders/1c5zy5-aPLTidKKS8JzVceoXQbSFKisrG) -> Patientendaten
+2. [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Diagnosen
+3. [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Behandlungen
+4. [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Auswirkung der Behandlung auf den Gesundheitszustand des Patienten 
+5. [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)	-> Medikamentengabe
+
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
