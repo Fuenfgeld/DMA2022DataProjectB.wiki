@@ -90,8 +90,7 @@ Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehou
 Die Daten sind eindeutig identifizierbar -> sind damit keine doppelten/redundanten Daten gemeint??
 Versionierung: Die Daten sind versioniert -> durch Githubs Versionierungsmechanismus. oder Die Daten sind nicht versioniert, liegen also stets nur der aktuellsten Form in Google Drive vor.
 Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
-Die Projektorganisation erfolgt mittels Issues auf GitHub. 
-(heißen die Punkte auf https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1 Issues ?)
+Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf GitHub. 
 
 Datenerhaltung/Sicherungskopie:
 Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch liegen die Rohdaten auf den lokalen Rechnern der Gruppenmitglieder.
