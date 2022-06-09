@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
-[1. Fragestellung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Analyse-von-Brustkrebsdaten)
+[1. Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#1-administrative-daten)
+[2. Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)
+[3. Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#3-datenmanagement)
+[3.1. Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)
 
-[2. Analyse von Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Analyse-von-Brustkrebsdaten)
-
-[3. Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan)
 # Datenmanagementplan
 ## 1. Administrative Daten
 ## 2. Verantwortlichkeiten (Kontaktdaten)
