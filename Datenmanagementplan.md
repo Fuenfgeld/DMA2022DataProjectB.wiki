@@ -13,10 +13,10 @@
 
 <b id="docs-internal-guid-4e561d86-7fff-3d02-cbcb-379557c3bd69" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: -5.4pt;">
 
-Projekt ID |  
+Projekt ID |  1
 -- | --
-Projektname | Analyse von Brustkrebsdaten  
-Projekttitel |  
+Projektname | DMA2022DataProjectB  
+Projekttitel |  Analyse von Brustkrebsdaten
 Projektbeschreibung mit Datensatzbeschreibung | Warum werden Daten erhoben ?Für wen nützlich ?
 Projektlaufzeit (Beginn/Ende) |  von 02-06-2022 bis 07-07-2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung |  
@@ -53,6 +53,7 @@ Voraussetzung: Einverständniserklärungen…
 
 Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
 Folgende Tabellen und Variablen werden für die Analyse verwenden:
+
 ToDO
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
