@@ -18,13 +18,13 @@ Projekt ID |  
 Projektname | Analyse von Brustkrebsdaten  
 Projekttitel |  
 Projektbeschreibung mit Datensatzbeschreibung | Warum werden Daten erhoben ?Für wen nützlich ?
-Projektlaufzeit (Beginn/Ende) |  
+Projektlaufzeit (Beginn/Ende) |  von 02-06-2022 bis 07-07-2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung |  
 Projektleiter ICON |  
 Studienleiter (Principal Investigator), falls bekannt ORCID |  
 Zuständige Ethikkommission,Votum |  
 Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von ForschungsdatenZ.B. DIZ Geschäftsordnung/Nutzungsordnung 
-Datum der Erstellung/Änderung DMP, Version | <2022-06-09, Version 1.0>
+Datum der Erstellung/Änderung DMP, Version | <09-06-2022, Version 1.0>
 
 </div></b>
 
