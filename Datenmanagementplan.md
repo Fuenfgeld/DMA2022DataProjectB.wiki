@@ -52,8 +52,8 @@ Externe Partner |   |  
 
 Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
 
-
 ToDO
+
 Folgende Tabellen werden für die Analyse verwenden:
 1. [Patients](https://drive.google.com/drive/u/1/folders/1c5zy5-aPLTidKKS8JzVceoXQbSFKisrG) -> Patientendaten
 2. [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Diagnosen
