@@ -23,10 +23,7 @@ Forschungsförderer und –programm bzw. Eigenfinanzierung |  
 Projektleiter ICON |  
 Studienleiter (Principal Investigator), falls bekannt ORCID |  
 Zuständige Ethikkommission,Votum |  
-Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von ForschungsdatenZ.B. DIZ Geschäftsordnung/Nutzungsordnung
-Zu beachtende Vorgaben von Dritten, optional |  
-Geplantes Publikationsdatum / Zeitraum der Datenpublikation |  
-Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) |  
+Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von ForschungsdatenZ.B. DIZ Geschäftsordnung/Nutzungsordnung 
 Datum der Erstellung/Änderung DMP, Version | <2022-06-09, Version 1.0>
 
 </div></b>
