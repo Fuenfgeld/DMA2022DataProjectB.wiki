@@ -7,7 +7,7 @@ Vergleich von Behandlungsarten bzgl. der Gesundheit (zusätzliche Parameter: Ges
 
 Welche Auswirkung haben verschiedene Behandlungsarten auf Patienten bzgl. der Gesundheit? (zusätzliche Parameter: Geschlecht, Ethnie, Alter und/oder Vorerkrankungen/zusätzliche Krankheiten
 
-#To Do 
+# To Do 
 
 ## Dokumentation der Datenquellen
 Wo kommen Daten her? Was für Daten? Welche Tabellen sind für unsere Fragestellung relevant?
