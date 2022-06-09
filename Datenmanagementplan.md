@@ -79,6 +79,32 @@ Die Qualität der Daten wird überprüft auf … mittels …
 #### B. Datenerhaltung (inkl. Speicherung und Backup)
 #### C. Zugriffssicherheit
 
+Beispielhafte Ausarbeitung des Punktes 3.2 (tatsächliche Ausgestaltung muss erarbeitet werden): 
+Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
+ 
+Schreibzugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
+Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse* Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
+* eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
+
+Die Daten sind eindeutig identifizierbar -> sind damit keine doppelten/redundanten Daten gemeint??
+Versionierung: Die Daten sind versioniert -> durch Githubs Versionierungsmechanismus. oder Die Daten sind nicht versioniert, liegen also stets nur der aktuellsten Form in Google Drive vor.
+Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
+Die Projektorganisation erfolgt mittels Issues auf GitHub. 
+(heißen die Punkte auf https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1 Issues ?)
+
+Datenerhaltung/Sicherungskopie:
+Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch liegen die Rohdaten auf den lokalen Rechnern der Gruppenmitglieder.
+
+Zugriffssicherheit: 
+Sowohl die Daten, welche auf Github abgelegt sind als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die Gruppenmitglieder (in Github hat außerdem noch Maximilian Fünfgeld als Repo-Inhaber Schreibzugriff). 
+Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
+
+
+
+Fragen: - was ist das HLZ?
+- erfolgen irgendwelche Sicherungsmaßnahmen von Seiten Herrn Fünfgelds?
+
+
 ### 3.3. Datendokumentation und Metadaten erstellen
 
 
