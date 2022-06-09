@@ -50,12 +50,16 @@ Externe Partner |   |  
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
 Voraussetzung: Einverständniserklärungen…
-Folgende Variablen werden erhoben:
-Die Forschungsdaten werden erfasst über …
-Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+
+Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
+Folgende Tabellen und Variablen werden für die Analyse verwenden:
+ToDO
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
+
+Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in einer Datenbank für weitere Analyse geladen.
+
 Die statistische Analyse erfolgt mit …
 
 
