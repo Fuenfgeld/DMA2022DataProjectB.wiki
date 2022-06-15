@@ -13,14 +13,16 @@
 
 <b id="docs-internal-guid-4e561d86-7fff-3d02-cbcb-379557c3bd69" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: -5.4pt;">
 
-Projekt ID |2
+
+Projekt |Beschreibung
 -- | --
+Projekt ID |2
 Projektname | DMA2022DataProjectB  
 Projekttitel |  Analyse von Brustkrebsdaten
 Projektbeschreibung mit Datensatzbeschreibung | Warum werden Daten erhoben ?Für wen nützlich ?
 Projektlaufzeit (Beginn/Ende) |  von 02-06-2022 bis 07-07-2022
-Forschungsförderer und –programm bzw. Eigenfinanzierung |  
-Projektleiter ICON |  
+Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
+Projektleiter ICON |Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld
 Studienleiter (Principal Investigator), falls bekannt ORCID |  
 Zuständige Ethikkommission,Votum |  
 Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von ForschungsdatenZ.B. DIZ Geschäftsordnung/Nutzungsordnung 
@@ -36,10 +38,10 @@ Datum der Erstellung/Änderung DMP, Version | <09-06-2022, Version 1.0>
 
 Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
-Forscher, |   |  
-DIZ, optional |   |  
-Datenmanager |   | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
-Externe Partner |   |  
+Forscher, Datenmanager | Mariia Robota  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
+Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
+Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
+Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse 
 
 </div></b>
 
