@@ -15,3 +15,14 @@ Unsere Planung läuft über das [Projects Tab](https://github.com/Fuenfgeld/DMA2
 
 Die Ideensammlung und die detaillierte Planung sind in [To Do](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Analyse-von-Brustkrebsdaten#to-do).
 
+***
+
+## Kommunikation
+
+Digitale Treffen:
+* Donnerstag 17 - 18:30 Uhr Vorlesungstermine (Review)
+* Einmal pro Woche über Discord Server (Nur Gruppe)
+
+Sonstige Kommunikation läuft über den Discord Chat
+
+
