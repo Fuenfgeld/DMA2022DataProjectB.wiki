@@ -17,10 +17,10 @@
 Projekt |Beschreibung
 -- | --
 Projekt ID |2
-Projektname | DMA2022DataProjectB  
-Projekttitel |  Analyse von Brustkrebsdaten
-Projektbeschreibung mit Datensatzbeschreibung | Warum werden Daten erhoben ?Für wen nützlich ?
-Projektlaufzeit (Beginn/Ende) |  von 02-06-2022 bis 07-07-2022
+Projektname |DMA2022DataProjectB  
+Projekttitel |Analyse von Brustkrebsdaten
+Projektbeschreibung mit Datensatzbeschreibung |Warum werden Daten erhoben ?Für wen nützlich ?
+Projektlaufzeit (Beginn/Ende) |von 02-06-2022 bis 07-07-2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
 Projektleiter ICON |Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld
 Studienleiter (Principal Investigator), falls bekannt ORCID |  
