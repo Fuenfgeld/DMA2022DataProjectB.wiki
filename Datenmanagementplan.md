@@ -57,13 +57,13 @@ Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/
 ToDO
 
 Folgende Tabellen werden für die Analyse verwenden:
-1. [Patients](https://drive.google.com/drive/u/1/folders/1c5zy5-aPLTidKKS8JzVceoXQbSFKisrG) -> Patientendaten
+1. [Patients](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Patientendaten
 2. [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Diagnosen
 3. [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Behandlungen
 4. [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Auswirkung der Behandlung auf den Gesundheitszustand des Patienten 
 5. [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)	-> Medikamentengabe
 
-
+Die Tabellen befinde sich in der Folder [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
 
