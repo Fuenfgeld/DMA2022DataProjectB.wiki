@@ -81,14 +81,10 @@ To Do
 
 Die Qualität der Daten wird überprüft auf … mittels …
 
-### 3.2. Datenspeicherung und Datenzugriff
-
-#### A. Datenorganisation inklusive Versionierung
-#### B. Datenerhaltung (inkl. Speicherung und Backup)
-#### C. Zugriffssicherheit
 
 
-### Datenspeicherung und Datenzugriff 3.2 (erster Entwurf, wird fortlaufend angepasst): 
+### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
+ 
 Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
  
 Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Arbeitsgruppe sowie der Dozent.
