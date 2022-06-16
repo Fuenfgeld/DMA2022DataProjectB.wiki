@@ -122,7 +122,38 @@ Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
 ### 3.3. Datendokumentation und Metadaten erstellen
+A. Dokumentation der Forschungsdaten
+Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Informationsgehaltes und der Schemata sowie Metatdaten. 
 
+  1. Tabelle [Patients](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+
+     Die Tabelle beinhaltet Informationen zu einem Patienten, welcher durch das Attribut id identifiziert 
+     eindeutig beschrieben wird. Weiterhin finden sich personenbezogene Daten wie Vor- und Nachname, 
+     Geschlecht und vollständige Adresse. Des Weiteren auch zwei Attribute bezüglich Krankenversicherung des 
+     jeweiligen Patienten welche Informationen zu den Krankeversicherungskosten (HEALTHCARE_EXPENSES) und 
+     abgedeckten Krankenversicherungskosten (HEALTHCARE_COVERAGE) findet.
+
+  2. Tabelle [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+
+     Die Tabelle beinhaltet Informationen zu der Kondition von Patienten. Ein Patient wird hierbei über das 
+     Attribut id aus der Tabelle Patient identifiziert. Die Kondition des ist notiert als eine SNOMED CT id und  
+     durch das Attribut Beschreibung (DESCRIPTION) in Schrift notiert.
+     Spalte Encounters -->?
+
+  3. Tabelle [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+
+     Die Tabelle beinhaltet Infornmationen zu den Vorgehen bei entsprechender Krankheit eines Patienten. 
+     Hierbei kann ein Patient auch mehrmals referenziert werden, da unterschiedliche Konditionen vorliegen 
+     können oder bei wiederauftreten eine erneute Behandlung erforderlich ist. Das Vorgehen wird durch eine 
+     SNOMED CT (Procedure) Id und deren korrespondieren Beschreibung festgehalten.
+     Spalte Encounters -->?
+
+ 4.  Tabelle [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+
+     Die Tabelle beinhaltet Informationen zu den medizinische Obversationen eines Patienten gekenzeichnet durch 
+     die ID eines Patienten hinsichtlich eines Datums beschrieben in durch das Attribut Datum (DATE). Das 
+     Attribut Bechreibung (Description) enthält einen Wert zur Beschreibung des Zustandes eines Patienten ( 
+     Wertebereich [QALY, DALY, QOLS] ) und dem berechnete Wert (VALUE).
 
 ### 3.4. Data Sharing
 Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführen Analysen und deren zugrundeliegenden Daten und Metadaten
