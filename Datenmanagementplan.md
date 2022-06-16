@@ -116,7 +116,12 @@ Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
 ### 3.4. Data Sharing
-#### A. Publikation, Verfügbarmachung der Daten
-#### B. Langzeitarchivierung
+Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführen Analysen und deren zugrundeliegenden Daten und Metadaten
 
+#### A. Publikation, Verfügbarmachung der Daten
+Wir planen die gesamten uns zu Verfügung stehenden Daten und Metadaten, sowie den von uns geschriebenen Code im vollen Umfang auf Anfrage verfügbar zu machen. Wir stimmen mit der Deklaration des an der Universität Stanford beheimateten WaveLabs überein die besagt, dass die Beschreibung der Vorgehensweise und Darstellung der Ergebnisse lediglich Werbung für die
+wissenschaftliche Arbeit sind zu deren Umfang die gesamten notwendigen Bausteine gehören die zur Reproduktion jedes einzelnen Ergebnis benötigt werden.
+
+#### B. Langzeitarchivierung
+Wir möchten die Daten nach den FAIR Prinzipien auf lange Frist zugänglich machen, der FAIR Standard zur 
 
