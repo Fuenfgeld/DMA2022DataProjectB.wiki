@@ -88,7 +88,7 @@ Die Qualität der Daten wird überprüft auf … mittels …
 #### C. Zugriffssicherheit
 
 
-## Datenspeicherung und Datenzugriff 3.2 (erster Entwurf, wird fortlaufend angepasst): 
+### Datenspeicherung und Datenzugriff 3.2 (erster Entwurf, wird fortlaufend angepasst): 
 Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
  
 Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Arbeitsgruppe sowie der Dozent.
@@ -115,7 +115,7 @@ Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 [1] Data Warehouse: eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
 
 
-## offene Fragen: 
+### offene Fragen: 
 1. Werden Dateien in Drive & Github gespeichert?
 2. Ist mit eindeutig identifizierbarern Daten gemeint, dass Daten nicht doppelten/redundanten vorhanden sind??
 3. Was ist das HLZ?
