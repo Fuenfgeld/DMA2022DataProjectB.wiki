@@ -54,7 +54,8 @@ Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren 
 
 Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
 
-ToDO
+To Do
+
 Die benötigte für die Studie Tabellen befinden sich in der Folder [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 
 Folgende Tabellen werden für die Analyse verwenden:
@@ -66,14 +67,18 @@ Folgende Tabellen werden für die Analyse verwenden:
 
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
+To Do
+
 Transkription, Bereinigung, Anonymisierung
 
-Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in einer Datenbank für weitere Analyse geladen.
+Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen.
 
 Die statistische Analyse erfolgt mit …
 
 
 #### C. Maßnahmen zur Qualitätssicherung
+To Do
+
 Die Qualität der Daten wird überprüft auf … mittels …
 
 ### 3.2. Datenspeicherung und Datenzugriff
