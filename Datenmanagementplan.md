@@ -88,30 +88,38 @@ Die Qualität der Daten wird überprüft auf … mittels …
 #### C. Zugriffssicherheit
 
 
-## Beispielhafte Ausarbeitung des Punktes 3.2 (tatsächliche Ausgestaltung muss erarbeitet werden): 
+## Datenspeicherung und Datenzugriff 3.2 (erster Entwurf, wird fortlaufend angepasst): 
 Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
  
-Schreibzugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
-Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse* Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
-* eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
+Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Arbeitsgruppe sowie der Dozent.
+Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
 
-Die Daten sind eindeutig identifizierbar -> sind damit keine doppelten/redundanten Daten gemeint??
-Versionierung: Die Daten sind versioniert -> durch Githubs Versionierungsmechanismus. oder Die Daten sind nicht versioniert, liegen also stets nur der aktuellsten Form in Google Drive vor.
+Die Daten sind eindeutig identifizierbar.
+
+Versionierung: 
+Auf Github sind die Daten durch Githubs Versionierungsmechanismus versioniert. 
+Auf Google Drive sind die Daten nicht versioniert, liegen also stets nur der aktuellsten Form in Google Drive vor.
+
+Organisation und Dokumentation:
 Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
-Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf GitHub. 
+Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf GitHub. (siehe https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1)
 
 Datenerhaltung/Sicherungskopie:
 Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch liegen die Rohdaten auf den lokalen Rechnern der Gruppenmitglieder.
 
 Zugriffssicherheit: 
-Sowohl die Daten, welche auf Github abgelegt sind als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die Gruppenmitglieder (in Github hat außerdem noch Maximilian Fünfgeld als Repo-Inhaber Schreibzugriff). 
+Sowohl die Daten, welche auf Github abgelegt sind als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die Gruppenmitglieder (in Github hat außerdem noch Maximilian Fünfgeld als Ersteller des Repositoriums Schreibzugriff). 
 Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
+[1] Data Warehouse: eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
 
-## Fragen: 
-- was ist das HLZ?
-- erfolgen irgendwelche Sicherungsmaßnahmen von Seiten Herrn Fünfgelds?
+
+## offene Fragen: 
+1. Werden Dateien in Drive & Github gespeichert?
+2. Ist mit eindeutig identifizierbarern Daten gemeint, dass Daten nicht doppelten/redundanten vorhanden sind??
+3. Was ist das HLZ?
+4. Erfolgen irgendwelche Sicherungsmaßnahmen seitens Herrn Fünfgeld?
 
 
 
