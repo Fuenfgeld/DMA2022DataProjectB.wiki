@@ -36,9 +36,9 @@ Datum der Erstellung/Änderung DMP, Version | <09-06-2022, Version 1.0>
 
 Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
-Forscher, Datenmanager | Mariia Robota  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
 Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
-Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
+Forscher, Datenmanager | Christian Singer  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
+Forscher, Datenmanager | Mariia Robota   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse
 Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse 
 
 </div></b>
