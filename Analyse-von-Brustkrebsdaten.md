@@ -1,9 +1,8 @@
-Welcome to the DMA2022DataProjectB wiki!
-
-
-# Fragestellungen
+# Fragestellung Hypothesen
 
 Welche Auswirkung haben verschiedene Behandlungsarten auf Patienten bzgl. der Gesundheit? (zusätzliche Parameter: Geschlecht, Ethnie, Alter und/oder Vorerkrankungen/zusätzliche Krankheiten
+
+Haben die Patienten mit der gleichen Zustandbeobachtung auch gleiche Behandlungen und Medikamenten erhalten?
 
 # To Do 
 
