@@ -23,8 +23,6 @@ Projektbeschreibung mit Datensatzbeschreibung |Warum werden Daten erhoben ?Für 
 Projektlaufzeit (Beginn/Ende) |von 02-06-2022 bis 07-07-2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
 Projektleiter ICON |Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld
-Studienleiter (Principal Investigator), falls bekannt ORCID |  
-Zuständige Ethikkommission,Votum |  
 Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von ForschungsdatenZ.B. DIZ Geschäftsordnung/Nutzungsordnung 
 Datum der Erstellung/Änderung DMP, Version | <09-06-2022, Version 1.0>
 
