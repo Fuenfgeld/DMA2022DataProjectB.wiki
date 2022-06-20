@@ -50,22 +50,15 @@ Forscher, Datenmanager |   |Organisation des Datenmanagements und der sicheren 
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
 
-Die Daten sind in *.csv-Format in  [GoogleDrive](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) gespeichert. Die Zugriffsrechte zu dem GoogleDrive haben nur die Teilnehmer des Kurses. 
+Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Datengrundlage dieses Projekts bilden synthetische Patientendaten, welche mittels [SyntheaTM](https://github.com/synthetichealth/synthea/wiki) erstellt wurden. SyntheaTM generiert qualitativ hochwertige synthetische, realistische, aber nicht reale Patientendaten und zugehörige Gesundheitsakten, die alle Aspekte der Gesundheitsversorgung abdecken. 
 
-To Do
+Der Aufbau der Daten wird [hier](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan/_edit) beschrieben. 
+
+Da es sich nicht um reale Patientendaten handelt muss keine vorherige Einwilligung zur Studienteilnahme erfolgen.
 
 Die benötigte für die Studie Tabellen befinden sich in der Folder [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 
-Folgende Tabellen werden für die Analyse verwenden:
-1. [Patients](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Patientendaten
-2. [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Diagnosen
-3. [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Behandlungen
-4. [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe) -> Auswirkung der Behandlung auf den Gesundheitszustand des Patienten 
-5. [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)	-> Medikamentengabe
-
-
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
-To Do
 
 Transkription, Bereinigung, Anonymisierung
 
@@ -78,8 +71,6 @@ Die statistische Analyse erfolgt mit …
 To Do
 
 Die Qualität der Daten wird überprüft auf … mittels …
-
-
 
 ### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
  
