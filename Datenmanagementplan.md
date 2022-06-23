@@ -37,9 +37,9 @@ Datum der Erstellung/Änderung DMP, Version | <09.06.2022, Version 1.0>
 Rolle | Name | Kommentar | Kontaktdaten 
 -- | -- | -- | --
 Forscher, Datenmanager | Shayan Mohajerani  |Datenmanagementorganisation, Datenspeicherung und Langzeitarchivierung, Datenanalyse | shayan.mohajerani@master-bids.de
-Forscher, Datenmanager | Christian Singer  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | christian.singer@master-bids.de
-Forscher, Datenmanager | Mariia Robota   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | mariia.robota@master-bids.de
-Forscher, Datenmanager | Ahmad Al-Taie  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | ahmad.al-taie@master-bids.de
+Forscher, Datenmanager | Christian Singer  |Datenmanagementorganisation, Datenspeicherung und Langzeitarchivierung, Datenanalyse | christian.singer@master-bids.de
+Forscher, Datenmanager | Mariia Robota   |Datenmanagementorganisation, Datenspeicherung und Langzeitarchivierung, Datenanalyse | mariia.robota@master-bids.de
+Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspeicherung und Langzeitarchivierung, Datenanalyse | ahmad.al-taie@master-bids.de
 
 </div></b>
 
