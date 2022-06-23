@@ -24,8 +24,8 @@ Projektlaufzeit (Beginn/Ende) |von 02.06.2022 bis 07.07.2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
 Projektleiter |Leitung und Betreuung des Studienmoduls erfolgt durch Maximilian Fünfgeld
 Relevante Policies (falls vorhanden) | --
-Datum der Erstellung/Änderung DMP, Version | <09.06.2022, Version 1.0>
-
+Datum der Erstellung/Änderung DMP | 09.06.2022
+Version | 1.0
 </div></b>
 
 ***
