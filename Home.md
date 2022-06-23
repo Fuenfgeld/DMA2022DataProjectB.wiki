@@ -5,7 +5,7 @@ Die Dokumentation zur Durchführung des Projektes finden Sie in [Analyse von Kre
 
 ***
 
-## Datenmenegmentaplan
+## Datenmanagementplan
 Der Zugang zum Datenmanagement Dokument befindet sich in [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan).
 
 ***
