@@ -35,7 +35,7 @@ Datum der Erstellung/Änderung DMP, Version | <09.06.2022, Version 1.0>
 <b id="docs-internal-guid-9fdb7b68-7fff-1628-0f6d-03836a2b50f7" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: -5.4pt;">
 
 Rolle | Name | Kommentar | Kontaktdaten 
--- | -- | --
+-- | -- | -- | --
 Forscher, Datenmanager | Shayan Mohajerani  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | shayan.mohajerani@master-bids.de
 Forscher, Datenmanager | Christian Singer  |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | christian.singer@master-bids.de
 Forscher, Datenmanager | Mariia Robota   |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten, Durchführung der Datenanalyse | mariia.robota@master-bids.de
