@@ -52,7 +52,7 @@ Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspei
 
 Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Datengrundlage dieses Projekts bilden synthetische Patientendaten, welche mittels [SyntheaTM](https://github.com/synthetichealth/synthea/wiki) erstellt wurden. SyntheaTM generiert qualitativ hochwertige synthetische, realistische, aber nicht reale Patientendaten und zugehörige Gesundheitsakten, die alle Aspekte der Gesundheitsversorgung abdecken. 
 
-Der Aufbau der Daten wird [hier](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan/_edit) beschrieben. 
+Der Aufbau der Daten wird #ToDo beschrieben. 
 
 Da es sich nicht um reale Patientendaten handelt muss keine vorherige Einwilligung zur Studienteilnahme erfolgen.
 
