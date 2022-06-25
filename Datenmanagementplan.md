@@ -87,7 +87,7 @@ Auf Google Drive sind die Daten nicht versioniert, liegen also stets nur der akt
 
 Organisation und Dokumentation:
 Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
-Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf GitHub. (siehe https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1)
+Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf [GitHub](https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1).
 
 Datenerhaltung/Sicherungskopie:
 Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch liegen die Rohdaten auf den lokalen Rechnern der Gruppenmitglieder.
@@ -98,17 +98,6 @@ Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
 [1] Data Warehouse: eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
-
-
-### offene Fragen: 
-1. Werden Dateien in Drive & Github gespeichert?
-2. Ist mit eindeutig identifizierbarern Daten gemeint, dass Daten nicht doppelten/redundanten vorhanden sind??
-3. Was ist das HLZ?
-4. Erfolgen irgendwelche Sicherungsmaßnahmen seitens Herrn Fünfgeld?
-
-
-
-
 
 ### 3.3. Datendokumentation und Metadaten erstellen
 A. Dokumentation der Forschungsdaten
