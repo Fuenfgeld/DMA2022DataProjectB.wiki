@@ -27,4 +27,34 @@ providers.csv | Arzt- und Krankenhaubezogene Registerdaten
 supplies.csv | Verbrauchsmaterialen
 
 Die *.csv Dateien careplans und disease enthalten keine Information, daher nehmen wir die Datei conditions als Erkrankungszustand. Zusätzlich wählen wir für unsere Untersuchung die Dateien: medications, procedures, observations. Auch die Tabelle patients, mit den patientenbezogenen Daten, benötigen wir für die Studie.
- 
+
+
+***
+
+# Datenbank Implementierung
+
+Die ausgewählte *.csv Dateien werde in SQLITE-Datenbank geladen. Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. 
+
+## SQL-Code
+
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb)
+
+## Datentypen und Schlüsselbeziehungen
+
+Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/sqliteDatabaseUnitTest.py), dass alle Daten der *.csv Dateien in die Datenbank eingetragen werden. Alle Attribute in jeder Tabelle werden untersucht, um einen sinnvollen Datentypen dafür auszuwählen. Alle Tabellen haben eine Verbindung durch Attribute patient_ID.
+
+## Detaillierte Information über die einzelnen Tabellen
+
+* [patients](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/patients)
+* [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions)
+* [medications](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications)
+* [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
+* [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
+
+Die Tabellen in der Datenbank enthalten die gleichen Namen. Den Zusammenhang zwischen den Daten ist mit der ER-Diagramm visualisiert:
+
+![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
+
+
+
+
