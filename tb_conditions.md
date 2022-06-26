@@ -1,4 +1,4 @@
-## Tabelle conditions
+Tabelle conditions
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
