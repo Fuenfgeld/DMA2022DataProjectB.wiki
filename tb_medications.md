@@ -4,7 +4,7 @@ Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
 START| NVARCHAR(20) | NOT NULL
 STOP | nvarchar(20) | DEFAULT NULL
-PATIENT | NVARCHAR(36) | FOREIGN KEY REFERENCES tb_patients (id), NOT NULL
+PATIENT | NVARCHAR(36) | FOREIGN KEY REFERENCES [tb_patients](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/tb_patients) (Id), NOT NULL
 PAYER | NVARCHAR(50) | NOT NULL
 ENCOUNTER | NVARCHAR(50) | NOT NULL
 CODE| INT | NOT NULL
