@@ -6,7 +6,7 @@
 
 3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten) 
 
-3.2  [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)
+3.2  [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff-erster-entwurf-wird-fortlaufend-angepasst)
 
 3.3  [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan#33-datendokumentation-und-metadaten-erstellen)
 
