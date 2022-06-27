@@ -28,8 +28,8 @@ Projektlaufzeit (Beginn/Ende) |von 02.06.2022 bis 07.07.2022
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
 Projektleiter |Leitung und Betreuung des Studienmoduls erfolgt durch Maximilian Fünfgeld
 Relevante Policies (falls vorhanden) | --
-Datum der Erstellung/Änderung DMP | 09.06.2022
-Version | 1.0
+Datum der Erstellung/Änderung DMP | 27.06.2022
+Version | 2.0
 </div></b>
 
 ***
@@ -54,11 +54,7 @@ Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspei
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
 
-Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Datengrundlage dieses Projekts bilden synthetische Patientendaten, welche mittels [SyntheaTM](https://github.com/synthetichealth/synthea/wiki) erstellt wurden. SyntheaTM generiert qualitativ hochwertige synthetische, realistische, aber nicht reale Patientendaten und zugehörige Gesundheitsakten, die alle Aspekte der Gesundheitsversorgung abdecken. 
-
-Der Aufbau der Daten wird #ToDo beschrieben. 
-
-Da es sich nicht um reale Patientendaten handelt muss keine vorherige Einwilligung zur Studienteilnahme erfolgen.
+To Do
 
 Die benötigte für die Studie Tabellen befinden sich in der Folder [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 
