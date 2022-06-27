@@ -78,7 +78,7 @@ Die Qualität der Daten wird überprüft auf … mittels …
 
 ### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
  
-Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive/Github in einem geteilten Ordner abgelegt werden.
+Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. unserem Github-Repo abgelegt werden.
  
 Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Arbeitsgruppe sowie der Dozent.
 Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
