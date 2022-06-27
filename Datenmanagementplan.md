@@ -87,14 +87,14 @@ Die Daten sind eindeutig identifizierbar.
 
 Versionierung: 
 Auf Github sind die Daten durch Githubs Versionierungsmechanismus versioniert. 
-Auf Google Drive sind die Daten nicht versioniert, liegen also stets nur der aktuellsten Form in Google Drive vor.
+Auf Google Drive sind die Daten nicht versioniert, liegen also stets nur in der aktuellsten Form in Google Drive vor.
 
 Organisation und Dokumentation:
 Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
 Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf [GitHub](https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1).
 
 Datenerhaltung/Sicherungskopie:
-Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch liegen die Rohdaten auf den lokalen Rechnern der Gruppenmitglieder.
+Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch sind die Rohdaten ebenfalls auf den lokalen Rechnern der Gruppenmitglieder gespeichert.
 
 Zugriffssicherheit: 
 Sowohl die Daten, welche auf Github abgelegt sind als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die Gruppenmitglieder (in Github hat außerdem noch Maximilian Fünfgeld als Ersteller des Repositoriums Schreibzugriff). 
