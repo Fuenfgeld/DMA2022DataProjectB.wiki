@@ -1,6 +1,6 @@
 Fragestellung Hypothesen
 
-Haben die Patienten mit der gleichen Erkrankungszustand auch gleiche Behandlungen und Medikamenten erhalten?
+Haben die Patienten mit gleichem Erkrankungszustand auch die gleiche Behandlung bzw. Medikation erhalten?
 
 
 
