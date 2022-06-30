@@ -20,7 +20,7 @@
 
 Projekt |Beschreibung
 -- | --
-Projekt ID |--
+Projekt ID |2
 Projektname | DMA2022DataProjectB
 Projekttitel |Analyse von Brustkrebsdaten
 Projektbeschreibung mit Datensatzbeschreibung |
