@@ -23,11 +23,9 @@ Projekt |Beschreibung
 Projekt ID |--
 Projektname | DMA2022DataProjectB
 Projekttitel |Analyse von Brustkrebsdaten
-Projektbeschreibung mit Datensatzbeschreibung |Warum werden Daten erhoben ?Für wen nützlich ? {Fiktivs Szenario hier beschreiben und mit Fragestellung kombinieren}
+Projektbeschreibung mit Datensatzbeschreibung |
 Projektlaufzeit (Beginn/Ende) |von 02.06.2022 bis 07.07.2022
-Forschungsförderer und –programm bzw. Eigenfinanzierung | Die Forschung erfolgt in Eigenfinanzierung 
-Projektleiter |Leitung und Betreuung des Studienmoduls erfolgt durch Maximilian Fünfgeld
-Relevante Policies (falls vorhanden) | --
+Relevante Policies (falls vorhanden) | 
 Datum der Erstellung/Änderung DMP | 27.06.2022
 Version | 2.0
 </div></b>
