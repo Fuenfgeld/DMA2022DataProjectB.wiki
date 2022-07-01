@@ -12,8 +12,7 @@ Welche Daten sind sensitiv/kritisch? wie werden sie behandelt? (z.B. Schutz der 
 was ist unsere Datenschema? -> z.B. Sternschema 
 
 ## Technische Konzepte
-Wie wird die höhe Qualität von Daten geleistet? 
-UnitTest.
+Technisch umgesetzte Konzepte sowie eine ausführliche Dokumentation zur Systemumgebung finden sich in dem Abschnitt [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Systemumgebung)? 
 
 ## ETL-Implementierung
 
