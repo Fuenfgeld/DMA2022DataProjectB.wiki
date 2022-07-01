@@ -12,4 +12,6 @@ Zu den verwendeten Programmiersprachen gehört zum eine [Python](https://docs.py
 
 ## Systeminitialisierung
 
+### 1. Manuelles Deployment
+
 Um die Datenanalyse durchzuführen kann die Datei  [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) manuell ausgeführt werden. Dies führt zu einer automatisierten Installierung aller benögtigten Softwareabhängigkeite wozu auch die Initialisierung der Sqlite Datenbank Breast Cancer und der zugehörigen [Dateninhalte](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) gehört. Eine ausführliche Beschreibung der erstellten Datenbanktabellen und deren Schemata findet sich auf der Wiki-Seite [Datenbanktabellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen). Das erstellte Datenmodell ist unter der Wiki-Seite [Brustkrebsdatenmodell ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) vorzufinden.
