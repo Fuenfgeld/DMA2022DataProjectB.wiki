@@ -19,7 +19,7 @@ Die Daten des Datensatzes liegen in Form von fünf `.csv` Dateien vor.
 Die einzelnen für unsere Analyses genutzten Daten enthalte eine Vielzahl von Spalten, die persönlichen Informationen enthalten. Ein Teil dieser Spalten reicht schon einzeln aus, um eine Person eindeutig zu identifizieren. Darunter fallen
 
 * Führerscheinnummer (_DRIVERS_ in `patients.csv`)
-* Ausweisnummer (_PASSPORT_ in `patients.csv`)
+* Passportnummer (_PASSPORT_ in `patients.csv`)
 
 Weiterhin enthalten die Dateien des Datensatzes Spalten, welche jeweils andere persönlichen Informationen enthalten. Im Falle von `patients.csv`: Namen, Vornamen, Ehestatus, Rasse, Ethnizität, Geschlecht, Geburtsort, Geburtsdatum. In `conditions.csv`, `observations.csv` und `procedures.csv` enthalten ebenfalls personenbezogene Daten, siehe Datenmanagementplan 3.3.
 
