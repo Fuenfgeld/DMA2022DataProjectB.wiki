@@ -8,4 +8,8 @@ Der implementierte Code wird zentral auf dem Github-Projekte [DMA2022PojectB](ht
 
 ## Programmiersprachen
 
-Zu den verwendeten Programmiersprachen gehört zum eine [Python](https://docs.python.org/3.8/tutorial/index.html) in der Version 3.8.10. Weiterhin wird zu Datenanalyse ein [Jupyter Notebook](https://ipython.org/ipython-doc/3/index.html) implementiert.  Für die Initialisierung des Projektes, lokal auf dem Rechner, wurde [Shellskript](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html) entworfen. 
+Zu den verwendeten Programmiersprachen gehört zum eine [Python](https://docs.python.org/3.8/tutorial/index.html) in der Version 3.8.10. Weiterhin wird zu Datenanalyse ein [Jupyter Notebook](https://ipython.org/ipython-doc/3/index.html) implementiert.  Für die Initialisierung des Projektes, lokal auf dem Rechner, wurde ein [Shellskript](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html) entworfen. 
+
+## Systeminitialisierung
+
+Um die Datenanalyse durchzuführen kann die Datei  [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) manuell ausgeführt werden. Dies führt zu einer automatisierten Installierung aller benögtigten Softwareabhängigkeite wozu auch die Initialisierung der Sqlite Datenbank Breast Cancer und der zugehörigen [Dateninhalte](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) gehört. Eine ausführliche Beschreibung der erstellten Datenbanktabellen und deren Schemata findet sich auf der Wiki-Seite [Datenbanktabellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen). Das erstellte Datenmodell ist unter der Wiki-Seite [Brustkrebsdatenmodell ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) vorzufinden.
