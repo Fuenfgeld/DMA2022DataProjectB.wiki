@@ -1,4 +1,6 @@
-Welcome to the DMA2022DataProjectB wiki!
+Herzlich Willkommen zum DMA2022DataProjectB. Das Projekt Entstand im Rahmen der Mastervorlesung Datenmanagement und Archivierung im Umfeld der Medizin des Sommersemester 2022. 
+
+Auf dieser Seite findet sich der zentrale Aufbau des Wikis wieder, welches zur dokumentation des Projektaufbaus und der Implementierungen dient. 
 
 ## Dokumentation
 Die Dokumentation zur Durchführung des Projektes finden Sie in [Analyse von Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Analyse-von-Brustkrebsdaten).
