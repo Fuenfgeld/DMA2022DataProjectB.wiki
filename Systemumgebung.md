@@ -12,6 +12,12 @@ Zu den verwendeten Programmiersprachen gehört zum eine [Python](https://docs.py
 
 ## Systeminitialisierung
 
-### 1. Manuelles Deployment
+### 1. Cloud Deployment
 
 Um die Datenanalyse durchzuführen kann die Datei  [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) manuell ausgeführt werden. Dies führt zu einer automatisierten Installierung aller benögtigten Softwareabhängigkeite wozu auch die Initialisierung der Sqlite Datenbank Breast Cancer und der zugehörigen [Dateninhalte](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) gehört. Eine ausführliche Beschreibung der erstellten Datenbanktabellen und deren Schemata findet sich auf der Wiki-Seite [Datenbanktabellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen). Das erstellte Datenmodell ist unter der Wiki-Seite [Brustkrebsdatenmodell ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) vorzufinden.
+
+### 2. Lokales Deployment
+
+Um das Projekt lokal zu Initialisieren wird empfolen einen Ordner lokal zu erstellen der beispielhaft den Namen DMA2022DataProjectB trägt. In diesem Ordner soll dann die Datei [start.sh](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Testing/start.sh) hinzugefügt werden. Anschließend kann eine beliebige ENtwicklungsumgebung geöffnet werden und in der Linux-Konsole der Entwicklungsumgebung gestartet werden. Hierzu muss folgender Befehl ausgeführt werden `./start.sh`. Zu beachten ist das der angezeigte Pfad der Konsole auf den erstellten Ordner mit der vorhandenen Shellskript Datei zeigen muss. Um dies zu überprüfen kann der Befehl `ls` ausgeführt werden, welcher zur Anzeige von Dateien und Unterordnern in dem aktuell befindlichen Ordner dient. Weiter wird auch vorrausgesetzt das Git als Werkzeug lokal auf dem Rechner installiert wurde, anderfalls kann dies über die offzielle [Webseite](https://git-scm.com/downloads) heruntergeladen werden. 
+Nach Ausführung des Befehls sollte sich die Projektstrukturs aus dem [DMA2022DataProjectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) lokal auf dem Rechner wiederfinden.
+
