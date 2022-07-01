@@ -6,7 +6,7 @@ Die Daten wurden auf redundante und fehlende Daten untersucht. Die Ergebnisse si
 
 
 Für den Aufbau des Sternschemas haben wir folgende Transformationsschritte durchgeführt:
-1. Tabellen [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions), [medications](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications),[procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures), [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations) erhalten einen primär-Schlüssel für die eindeutige Identifizierung jeder Zeile. Dafür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen primäre-Schlüßhel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
+1. Die Datenbanktabellen _conditions_, _medications_,_procedures_, _observations_ erhalten einen Primärschlüssel zur eindeutigen Identifizierung jeder Datenzeile. Hiefür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen Primärschlüssel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
 
