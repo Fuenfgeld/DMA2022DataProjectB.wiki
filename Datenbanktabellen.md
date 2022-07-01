@@ -30,7 +30,7 @@ TOTALCOST | FLOAT | NOT NULL
 REASONCODE| FLOAT | NOT NULL      
 REASONDESCRIPTION | NVARCHAR(50) | NOT NULL      
 
-### Tabelle procedures
+### procedures
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
