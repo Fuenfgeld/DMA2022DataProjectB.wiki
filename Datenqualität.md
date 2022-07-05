@@ -9,7 +9,7 @@ Punkte von Relevanz waren:
 
 ## Ungültige Werte
 
-Um die Tabellen etwas näher zu beleuchten wurden die Daten inspiziert und geprüft, ob sich ungültige Einträge in den Daten verbergen, hierfür kann die Methode `.isna()` genutzt werden. 
+Um die Tabellen etwas näher zu beleuchten wurden die Daten inspiziert und geprüft, ob sich ungültige Einträge in den Daten verbergen, hierfür kann die Pandas-Methode `.isna()` genutzt werden. 
 
 Die Prüfung der Tabellen auf ungültige Werte hat folgendes ergeben: 
 
@@ -20,7 +20,9 @@ Man sieht, dass viele Spalten ungültige Werte enthalten, dies muss bei der Ausw
 
 ## Primärschlüsselermittlung
 
-Um sicherzustellen, dass sich die Spalte _Id_ als Primärschlüssel eignet, muss überprüft werden, ob die _Id_-Werte jeweils einmalig vorhanden sind, dies wird mit `.is_unique()` gemacht. Die Prüfung hat ergeben, dass die _Id_-Werte einmalig vorhanden sind und sich die Spalte somit als Primärschlüssel eignet.
+Um sicherzustellen, dass sich die Spalte _Id_ als Primärschlüssel eignet, muss überprüft werden, ob die _Id_-Werte jeweils einmalig vorhanden sind, dies wird mit `.is_unique()` gemacht. 
+
+Die Prüfung hat ergeben, dass die _Id_-Werte einmalig vorhanden sind und sich die Spalte somit als Primärschlüssel eignet.
 
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
