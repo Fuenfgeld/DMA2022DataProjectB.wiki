@@ -2,10 +2,10 @@
 
 Punkte von Relevanz waren:
 
-   • Ungültige Werte - Daten inspizieren und auf ungültige Werte prüfen<br/>
-   • Primärschlüsselwahl - welche Variable eignet sich als Primärschlüssel<br/>
-   • Duplikatprüfung<br/>
-   • Tabellen verbinden - wie sollten die Tabellen optimalerweise verbunden (gejoint) werden<br/>
+   - Ungültige Werte - Daten inspizieren und auf ungültige Werte prüfen<br/>
+   - Primärschlüsselwahl - welche Variable eignet sich als Primärschlüssel<br/>
+   - Duplikatprüfung<br/>
+   - Tabellen verbinden - wie sollten die Tabellen optimalerweise verbunden (gejoint) werden<br/>
 
 
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
