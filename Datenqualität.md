@@ -1,4 +1,4 @@
- In der Datei [Datenprüfung](https://raw.githubusercontent.com/Fuenfgeld/DMA2022DataProjectB/Ahmads_Arbeitsbereich/Datenpruefung/Datenpruefung_neu.ipynb) wurde die Qualität der Daten geprüft. 
+ In der Datei [Datenprüfung](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/Ahmads_Arbeitsbereich/Datenpruefung/Datenpruefung_neu.ipynb) wurde die Qualität der Daten geprüft. 
 
 Punkte von Relevanz waren:
 
