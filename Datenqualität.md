@@ -24,6 +24,14 @@ Um sicherzustellen, dass sich die Spalte _Id_ als Primärschlüssel eignet, muss
 
 Die Prüfung hat ergeben, dass die _Id_-Werte einmalig vorhanden sind und sich die Spalte somit **als Primärschlüssel eignet**.
 
+## Duplikatprüfung
+
+Um die Daten tiefergehend zu untersuchen, wurde noch geprüft welche Variablen in den Tabellen Duplikate sind und welche nicht.
+
+Das Ergebnis kann man hier sehen: 
+
+![](https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/Duplikate.png)
+
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
 
