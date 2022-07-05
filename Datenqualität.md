@@ -2,7 +2,7 @@
 
 Punkte von Relevanz waren:
 
-   • Ungültige Werte - Daten inspizieren und auf ungültige Werte prüfen
+   • Ungültige Werte - Daten inspizieren und auf ungültige Werte prüfen\n
    • Primärschlüsselwahl - welche Variable eignet sich als Primärschlüssel 
    • Duplikatprüfung
    • Tabellen verbinden - wie sollten die Tabellen optimalerweise verbunden (gejoint) werden
