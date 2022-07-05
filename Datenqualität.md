@@ -7,6 +7,9 @@ Punkte von Relevanz waren:
    - Duplikatprüfung<br/>
    - Tabellen verbinden  - wie sollten die Tabellen optimalerweise verbunden (gejoint) werden<br/>
 
+## Ungültige Werte
+
+Die Prüfung der Tabellen auf ungültige Werte hat folgendes ergeben: 
 
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
