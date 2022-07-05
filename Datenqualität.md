@@ -10,7 +10,11 @@ Punkte von Relevanz waren:
 ## Ungültige Werte
 
 Die Prüfung der Tabellen auf ungültige Werte hat folgendes ergeben: 
+
 ![](https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/ung%C3%BCltige%20Werte.png)
+
+Man sieht, dass viele Spalten ungültige Werte enthalten, dies muss bei der Auswertung berücksichtigt werden.
+
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
 
