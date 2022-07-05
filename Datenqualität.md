@@ -22,7 +22,7 @@ Man sieht, dass viele Spalten ungültige Werte enthalten, dies muss bei der Ausw
 
 Um sicherzustellen, dass sich die Spalte _Id_ als Primärschlüssel eignet, muss überprüft werden, ob die _Id_-Werte jeweils einmalig vorhanden sind, dies wird mit `.is_unique()` gemacht. 
 
-Die Prüfung hat ergeben, dass die _Id_-Werte einmalig vorhanden sind und sich die Spalte somit als Primärschlüssel eignet.
+Die Prüfung hat ergeben, dass die _Id_-Werte einmalig vorhanden sind und sich die Spalte somit *als Primärschlüssel eignet*.
 
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
