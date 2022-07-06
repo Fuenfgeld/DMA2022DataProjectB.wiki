@@ -32,6 +32,22 @@ Das Ergebnis kann man hier sehen:
 
 ![](https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/Duplikate.png)
 
+
+# Ausreißer identifizieren
+
+Im Zuge des Studiums der Daten, sollten auch Ausreißer identifiziert werden. Dies kann beispielsweise mit der `plotly.express`-Bibliothek umgesetzt werden. 
+
+Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTALCOST_:
+
+https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/Ausrei%C3%9Fer.png
+
+
+
+
+
+
+
+
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
 
