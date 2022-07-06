@@ -39,14 +39,14 @@ Im Zuge des Studiums der Daten, sollten auch Ausreißer identifiziert werden. Di
 
 Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTALCOST_:
 
-https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/Ausrei%C3%9Fer.png
+![](https://github.com/Fuenfgeld/DMA2022DataProjectB/raw/Ahmads_Arbeitsbereich/Datenpruefung/Ausrei%C3%9Fer.png)
 
-
-
-
-
-
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
