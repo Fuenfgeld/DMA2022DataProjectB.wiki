@@ -13,4 +13,4 @@
   * [mappingtabelle conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-tabel-conditions_new) 
   * [mappingtabelle procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-tabel-procedures_new)  
   * [mappingtabelle medications_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-tabel-medications_new)   
-  * [mappingtabelle observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-tabel-observations_new) 
+  * [mappingtabelle observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-observations_new) 
