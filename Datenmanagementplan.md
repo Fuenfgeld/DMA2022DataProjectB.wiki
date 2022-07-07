@@ -62,9 +62,9 @@ Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github
 
 ### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
  
-Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. unserem Github-Repo abgelegt werden.
+Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. im [Github-Repo](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) abgelegt sind.
  
-Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Mitglieder der Studie.
+Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder der Studie.
 Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
 
 Die Daten sind eindeutig identifizierbar.
