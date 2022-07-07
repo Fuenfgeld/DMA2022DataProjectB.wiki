@@ -16,8 +16,14 @@ Für den Aufbau des Sternschemas haben wir folgende Transformationsschritte durc
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
 
+Das Sternschema für das Datenmodel ist geeignet für die Beantwortung unsere [Fragestellung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung). Das Model besteht aus einer Faktentabelle und mehrerer Dimensionstabellen. 
 
-2. Die Tabellen [_conditions_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions), [_medications_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications), [_procedures_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures), [_observations_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations) erhalten einen Primärschlüssel zur eindeutigen Identifizierung jeder Datenzeile. Hiefür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen Primärschlüssel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
+2. Anonymisierung der Daten
+Bei der Erstellung des Datenmodells wurden die kritischen Daten nicht in die neue Tabelle übernommen. Die Informationen über Name, Nachname, Pass, Führerschein und Adresse wurden aus der Daten gelöscht, sodass die Patienten nur Anhang des Primärschlüssels identifizierbar sind. Aus der Information aus dem Geburtsdatum wurde nur das Jahr in die neue Tabelle übernommen. Nach der Anonymisierung entsteht eine neue Dimensionstabelle _patients_new_, die alle benötigte Daten für unsere Studie beinhaltet:
+* [Mappingtabelle patients_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-patients_new)
+
+
+3. Die Tabellen [_conditions_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions), [_medications_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications), [_procedures_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures), [_observations_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations) erhalten einen Primärschlüssel _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_, _CONDITIONS_ID_ zur eindeutigen Identifizierung jeder Datenzeile. Hiefür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen Primärschlüssel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
 
 Zur Übersicht aller Daten, die in die Forschungsdatenbasis beinhalten werden, sind die einzelnen Mapping-Tabellen dargestellt:
 
@@ -27,16 +33,11 @@ Zur Übersicht aller Daten, die in die Forschungsdatenbasis beinhalten werden, s
 * [Mappingtabelle medications_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-medications_new)
 
 
-![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
 
+4. Erstellung der Faktentabelle:
 
-3. Anonymisierung der Daten
-Bei der Erstellung des Datenmodells wurden die kritischen Daten nicht in die neue Tabelle übernommen. Die Informationen über Name, Nachname, Pass, Führerschein und Adresse wurden aus der Daten gelöscht, sodass die Patienten nur Anhang des Primärschlüssels identifizierbar sind. Aus der Information aus dem Geburtsdatum wurde nur das Jahr in die neue Tabelle übernommen.
+Die Faktentabelle _patients_careplans_ entsteht, indem wir nur die Patienten mit einer Kondition aus der Tabelle [_conditions_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new) nehmen und verknüpfen mit den Tabellen [_medications_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications_new), [_procedures_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures_new) und [_observations_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations_new) getrennt. Die Primärschlüssel _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_, _CONDITIONS_ID_werden als foreign key zu den Tabellen _conditions_new_, _medications_new_, _procedures_new_, _observations_new_ referenziert. Die Ergebnisse werden anschließend in einer neuen Tabelle _patients_careplans_ vereinigt.
 
-  
-
-# Aufbau des Sternschemas
-Das Sternschema für das Datenmodel ist geeignet für die Beantwortung unsere [Fragestellung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung). Das Model besteht aus einer Faktentabelle und mehrerer Dimensionstabellen. 
-
+# Datenmodell nach ETL-Prozess:
 
 ![Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Sternschema.png) 
