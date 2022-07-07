@@ -1,4 +1,4 @@
-### conditions
+### Informationen in der Tabelle _conditions_
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
