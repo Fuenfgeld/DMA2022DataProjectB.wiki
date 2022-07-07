@@ -50,7 +50,7 @@ Die Daten, die wir vom Krebszentrum erhalten habe, befinden sich in Google Drive
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 
-Die Qualität der Daten wurde in dem Anschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität). Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
+Die Qualität der Daten wurde in dem Anschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
 
 Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen. Alle durchgeführte Schritte sind in folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb). 
 
