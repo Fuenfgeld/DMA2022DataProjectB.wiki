@@ -1,6 +1,11 @@
 # Einleitung
 
-Die Daten wurden auf redundante und fehlende Daten untersucht. Die Ergebnisse sind in [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) dargestellt.  
+Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
+
+1. Identifikation der redundante und fehlende Daten. Die Ergebnisse zu diesem Abschnitt sind in [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) dargestellt
+2.  Untersuchung der erhaltenen Informationen auf die kritischen Daten, die wegen Datenmissbrauch und Sicherheitsstandards anonymisierten oder gelöscht werde. In der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) ist die Risikoanalyse beschrieben. 
+3. Identifikation der Abhängigkeit der Daten in der Tabellen
+4. Durchführung den notwendigen Schritten zur Transformation der Daten in das Sternschema
 
 
 Für den Aufbau des Sternschemas haben wir folgende Transformationsschritte durchgeführt:
@@ -15,5 +20,6 @@ Bei der Erstellung des Datenmodells wurden die kritischen Daten nicht in die neu
 
 # Aufbau des Sternschemas
 Das Sternschema für das Datenmodel ist geeignet für die Beantwortung unsere [Fragestellung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung). Das Model besteht aus einer Faktentabelle und mehrerer Dimensionstabellen. 
+
 
 ![Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Sternschema.png) 
