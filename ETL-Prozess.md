@@ -3,7 +3,7 @@
 Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
 
 1. Identifikation der redundante und fehlende Daten. Die Ergebnisse zu diesem Abschnitt sind in [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) dargestellt
-2.  Untersuchung der erhaltenen Informationen auf die kritischen Daten, die wegen Datenmissbrauch und Sicherheitsstandards anonymisierten oder gelöscht werde. In der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) ist die Risikoanalyse beschrieben. 
+2.  Untersuchung der erhaltenen Informationen auf die kritischen Daten, die wegen Datenmissbrauch und Sicherheitsstandards anonymisierten oder gelöscht werde. In der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) ist die Risikoanalyse beschrieben. 
 3. Identifikation der Abhängigkeit der Daten in der Tabellen
 4. Durchführung den notwendigen Schritten zur Transformation der Daten in das Sternschema
 
