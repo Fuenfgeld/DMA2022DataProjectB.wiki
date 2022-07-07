@@ -18,7 +18,7 @@ Projekttitel |Analyse von Brustkrebsdaten
 Projektbeschreibung mit Datensatzbeschreibung |
 Projektlaufzeit (Beginn/Ende) |von 02.06.2022 bis 07.07.2022
 Relevante Policies (falls vorhanden) | 
-Datum der Erstellung/Änderung DMP | 27.06.2022
+Datum der Erstellung/Änderung DMP | 07.07.2022
 Version | 2.0
 </div></b>
 
@@ -44,29 +44,27 @@ Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspei
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
 
-To Do
+Wir sind ein Pharmaunternehmen und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.
 
-Die benötigte für die Studie Tabellen befinden sich in der Folder [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
+Die Daten, die wir vom Krebszentrum erhalten habe, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe):
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 
-Transkription, Bereinigung, Anonymisierung
+Die Qualität der Daten wurde in dem Anschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität). Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
 
-Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen.
+Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen. Alle durchgeführte Schritte sind in folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb). 
 
-Die statistische Analyse erfolgt mit …
+Alle Transformationen mit der Daten sind im Anschnitt [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
 
 
 #### C. Maßnahmen zur Qualitätssicherung
-To Do
-
-Die Qualität der Daten wird überprüft auf … mittels …
+Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) dokumentiert.
 
 ### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
  
 Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. unserem Github-Repo abgelegt werden.
  
-Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Arbeitsgruppe sowie der Dozent.
+Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder dieser Mitglieder der Studie.
 Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
 
 Die Daten sind eindeutig identifizierbar.
