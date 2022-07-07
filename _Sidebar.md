@@ -10,7 +10,7 @@
   * [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
   * [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
 * [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess)
-  * [mappingtabelle patients_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-tabel-patients_new) 
+  * [mappingtabelle patients_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-patients_new) 
   * [mappingtabelle conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-conditions_new) 
   * [mappingtabelle procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-procedures_new)  
   * [mappingtabelle medications_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-medications_new)   
