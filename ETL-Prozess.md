@@ -21,10 +21,10 @@ Für den Aufbau des Sternschemas haben wir folgende Transformationsschritte durc
 
 Zur Übersicht aller Daten, die in die Forschungsdatenbasis beinhalten werden, sind die einzelnen Mapping-Tabellen dargestellt:
 
-[Mappingtabelle conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-conditions_new)
-[Mappingtabelle procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-procedures_new)
-[Mappingtabelle observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-observations_new)
-[Mappingtabelle medications_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-medications_new)
+* [Mappingtabelle conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-conditions_new)
+* [Mappingtabelle procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-procedures_new)
+* [Mappingtabelle observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-observations_new)
+* [Mappingtabelle medications_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-medications_new)
 
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
