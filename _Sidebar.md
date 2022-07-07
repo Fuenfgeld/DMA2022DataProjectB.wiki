@@ -1,5 +1,5 @@
 * [Home](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki)
-* [Fragestellung/Hypothese](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung-Hypothesen)
+* [Fragestellung/Hypothese](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan)
 * [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität)
 * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung)
