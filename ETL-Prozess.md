@@ -36,7 +36,9 @@ Zur Übersicht aller Daten, die in die Forschungsdatenbasis beinhalten werden, s
 
 4. Erstellung der Faktentabelle:
 
-Die Faktentabelle _patients_careplans_ entsteht, indem wir nur die Patienten mit einer Kondition aus der Tabelle [_conditions_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new) nehmen und verknüpfen mit den Tabellen [_medications_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications_new), [_procedures_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures_new) und [_observations_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations_new) getrennt. Die Primärschlüssel _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_, _CONDITIONS_ID_ werden als foreign key zu den Tabellen _conditions_new_, _medications_new_, _procedures_new_, _observations_new_ referenziert. Die Ergebnisse werden anschließend in einer neuen Tabelle _patients_careplans_ vereinigt.
+Die Faktentabelle _patients_careplans_ entsteht, indem wir nur die Patienten mit einer Kondition aus der Tabelle [_conditions_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new) nehmen und verknüpfen mit den Tabellen [_medications_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications_new), [_procedures_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures_new) und [_observations_new_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations_new) getrennt. Die Primärschlüssel _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_, _CONDITIONS_ID_ werden als Fremdschlüssel zu den Tabellen _conditions_new_, _medications_new_, _procedures_new_, _observations_new_ referenziert. Die Ergebnisse werden anschließend in einer neuen Tabelle _patient_careplans_ vereinigt.
+
+ * [Mappingtabelle patient_careplans](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-patient_careplans) 
 
 # Datenmodell nach ETL-Prozess:
 
