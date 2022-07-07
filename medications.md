@@ -1,4 +1,4 @@
-### Information aus der Datei _medications.csv_
+Information aus der Datei _medications.csv_
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
