@@ -1,4 +1,4 @@
-Information über die Daten aus der Datei _conditions.scv_:
+Dimensionstabelle _conditions_new_ :
 
 Spaltenname | Datentyp | Eigenschaften | Quelldatenbank | Quelltabelle | Quellspalte
 -- | -- | -- | -- | -- | --
