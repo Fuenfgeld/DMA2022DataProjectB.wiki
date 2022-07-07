@@ -1,4 +1,4 @@
-### Information aus der Datei _observations.csv_
+Information aus der Datei _observations.csv_
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
