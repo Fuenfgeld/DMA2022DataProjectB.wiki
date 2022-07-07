@@ -15,9 +15,8 @@ Projekt |Beschreibung
 -- | --
 Projektname | DMA2022DataProjectB
 Projekttitel |Analyse von Brustkrebsdaten
-Projektbeschreibung mit Datensatzbeschreibung |
+Projektbeschreibung mit Datensatzbeschreibung | Studie über Patienten, die an Brustkrebs erkrankt sind und einen korrolierenden Erkrankungszustand zueinander aufweisen, auch die gleiche Behandlung bzw. Medikation erhalten
 Projektlaufzeit (Beginn/Ende) |von 02.06.2022 bis 07.07.2022
-Relevante Policies (falls vorhanden) | 
 Datum der Erstellung/Änderung DMP | 07.07.2022
 Version | 2.0
 </div></b>
