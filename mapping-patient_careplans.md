@@ -5,7 +5,7 @@ Spaltenname | Datentyp | Eigenschaften | Quelltabelle | Quellspalte
 CAREPLAN_ID | INT| --|--| AUTOINCREMENT
 CONDITIONS_ID| INT|FOREIGN KEY, NOT NULL| [conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new)|CONDITIONS_ID
 CARE_TYPE | NVARCHAR(20)| name der Tabelle | -- | --
-TABLE_ID |INT | FOREIGN KEY, NOT NULL | [conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new) oder [procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures_new) oder [observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations_new)| _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_
+TABLE_ID |INT | FOREIGN KEY, NOT NULL | [conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions_new), [procedures_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures_new), [observations_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations_new)| _MEDICATIONS_ID_, _PROCEDURES_ID_, _OBSERVATIONS_ID_
 
 
 
