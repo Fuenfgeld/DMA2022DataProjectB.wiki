@@ -1,4 +1,4 @@
-Faktentabelle _patients_careplans_ :
+Faktentabelle _patient_careplans_ :
 
 Spaltenname | Datentyp | Eigenschaften | Quelltabelle | Quellspalte
 -- | -- | -- | -- | --
