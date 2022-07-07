@@ -1,6 +1,7 @@
 * [Home](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki)
 * [Fragestellung/Hypothese](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Fragestellung-Hypothesen)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenmanagementplan)
+* [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität)
 * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung)
 * [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) 
   * [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions)
