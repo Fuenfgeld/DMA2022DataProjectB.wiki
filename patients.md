@@ -1,4 +1,4 @@
-### patients
+### Information aus der Datei _patients.csv_
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
