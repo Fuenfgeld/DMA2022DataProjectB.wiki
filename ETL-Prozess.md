@@ -4,18 +4,31 @@ Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
 
 1. Identifikation der redundante und fehlende Daten. Die Ergebnisse zu diesem Abschnitt sind in [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) dargestellt
 2.  Untersuchung der erhaltenen Informationen auf die kritischen Daten, die wegen Datenmissbrauch und Sicherheitsstandards anonymisierten oder gelöscht werde. In der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) ist die Risikoanalyse beschrieben. 
-3. Identifikation der Abhängigkeit der Daten in der Tabellen
+3. Identifikation der Abhängigkeit der Daten in der Tabellen. Die Daten und dessen Abhängigkeit sind in [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) dokumentiert.
 4. Durchführung den notwendigen Schritten zur Transformation der Daten in das Sternschema
 
 
+# Dokumentation der Schritte zur Erstellung des Datenschemas
+
 Für den Aufbau des Sternschemas haben wir folgende Transformationsschritte durchgeführt:
-1. Die [Datenbanktabellen ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen) _conditions_, _medications_, _procedures_, _observations_ erhalten einen Primärschlüssel zur eindeutigen Identifizierung jeder Datenzeile. Hiefür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen Primärschlüssel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
+ 
+1. Die [Datenbanktabellen ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen) _conditions_, _medications_, _procedures_, _observations_ und _patients_ stehen mit dem Attribut Patient_Id in der Abhängigkeit zu ein andere, wie es auf der folgenden Anbindung dargestellt. 
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
 
-# Anonymisierung der Daten
 
-Bei der Erstellung des Datenmodells wurden die kritischen Daten nicht in die neue Tabelle übernommen. Die Informationen über Name, Nachname, Pass, Führerschein und Adresse wurden aus der Daten gelöscht, sodass die Patienten nur Anhang des Primärschlüssels identifizierbar sind.
+2. Die Tabellen [_conditions_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions), [_medications_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications), [_procedures_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures), [_observations_](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations) erhalten einen Primärschlüssel zur eindeutigen Identifizierung jeder Datenzeile. Hiefür wurden neue Tabelle durch den Ausdruck _new gekennzeichnet. Bei der Erstellung erhalten sie einen zusätzlichen Primärschlüssel mit der automatischen Generierung und werden mit den Daten aus der alten Tabellen befühlt.
+
+Zur Übersicht aller Daten, die in die Forschungsdatenbasis beinhalten werden, sind die einzelnen Mapping-Tabellen dargestellt:
+
+
+
+![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
+
+
+3. Anonymisierung der Daten
+Bei der Erstellung des Datenmodells wurden die kritischen Daten nicht in die neue Tabelle übernommen. Die Informationen über Name, Nachname, Pass, Führerschein und Adresse wurden aus der Daten gelöscht, sodass die Patienten nur Anhang des Primärschlüssels identifizierbar sind. Aus der Information aus dem Geburtsdatum wurde nur das Jahr in die neue Tabelle übernommen.
+
   
 
 # Aufbau des Sternschemas
