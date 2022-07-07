@@ -1,4 +1,4 @@
-### Informationen in der Tabelle _conditions_
+Information über die Daten aus der Datei _conditions.scv_:
 
 Spaltenname | Datentyp | Eigenschaften
 -- | -- | --
