@@ -23,4 +23,7 @@ Nach Ausführung des Befehls sollte sich die Projektstrukturs aus dem [DMA2022Da
 
 ### Versionierung
 
-
+Bibliothek | Version | Beschreibung |
+---------- | ------- | ------------ |
+[panda](https://pandas.pydata.org/)| 1.4.3 | Verarbeitung und Analyse von Daten
+[Sqlite](https://www.sqlite.org/index.html) | 3.31.1 | DBMS zur Persistierung der Brustkrebsdaten
