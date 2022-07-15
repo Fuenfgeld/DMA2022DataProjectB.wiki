@@ -2,8 +2,6 @@ Herzlich Willkommen zum DMA2022DataProjectB. Das Projekt Entstand im Rahmen der 
 
 Auf dieser Seite findet sich der zentrale Gliederung des Wikis wieder, welches zur Dokumentation des Projektaufbaus und der Implementierungen dient. 
 
-## Dokumentation
-Die Dokumentation zur Durchführung des Projektes finden Sie in [Analyse von Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Analyse-von-Brustkrebsdaten).
 
 ***
 
