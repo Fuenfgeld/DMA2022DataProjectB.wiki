@@ -129,4 +129,4 @@ wissenschaftliche Arbeit sind zu deren Umfang die gesamten notwendigen Bausteine
 
 #### B. Langzeitarchivierung
 Wir möchten die Daten nach den FAIR Prinzipien auf lange Frist zugänglich machen. Die FAIR Prinzipien werden von den G20 Staaten und einer Reihe von renommierten Universitäten unterstützt. Die Prinzipien geben vor, dass man die gewünschten Daten innerhalb des Datensatzes leicht auffinden kann und diese dem Nutzer zugänglich sind, weiterhin sollen die Daten auf eine Art und Weise formatiert und beschrieben sein, welche deren Nutzung in Applikationen ohne große Hindernissen möglich machen. Die Daten müssen außerdem domänenspezifische 
-Standards erfüllen die deren Wiederverwendung in anderen Projekten begünstigen.
+Standards erfüllen (wie z.B einen hinreichenden Schutz der Privatsphäre und domänenkonforme Benennung) die deren Wiederverwendung in anderen Projekten begünstigen.
