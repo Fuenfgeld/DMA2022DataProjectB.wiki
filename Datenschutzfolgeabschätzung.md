@@ -2,7 +2,7 @@
 
 Die im Rahmen dieses Projekts verwendeten Daten wurden mit Einwilligung der Patienten erworben. Die Daten dienen der Beantwortung unserer Forschungsfrage: . 
 
-Gemäß Artikel 9 Absatz 1 der Datenschutz-Grundverordnung (DSGVO) handelt es sich bei den vorliegenden Daten um besondere Kategorien von personenbezogene Daten (Informationen über medizinische Konditionen) die umfangreich im Rahmen unserer Analysen verarbeitet werden sollen.
+Gemäß Artikel 9 Absatz 1 der Datenschutz-Grundverordnung ([DSGVO](https://www.bmj.de/DE/Themen/FokusThemen/DSGVO/DSVGO_node.html#:~:text=Seit%20dem%2025.,DS%2DGVO%20von%20gro%C3%9Fer%20Bedeutung.)) handelt es sich bei den vorliegenden Daten um besondere Kategorien von personenbezogene Daten (Informationen über medizinische Konditionen) die umfangreich im Rahmen unserer Analysen verarbeitet werden sollen.
 
  
 ## Personenbezogene Daten
