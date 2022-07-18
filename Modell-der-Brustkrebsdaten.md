@@ -51,7 +51,7 @@ Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.c
 * [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
 * [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
 
-Die Tabellen in der Datenbank enthalten die gleichen Namen. Den Zusammenhang zwischen den Daten ist mit der ER-Diagramm visualisiert:
+Die Tabellen in der Datenbank enthalten die gleichen Namen. Den Zusammenhang zwischen den Daten ist mit dem ER-Diagramm visualisiert:
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
 
