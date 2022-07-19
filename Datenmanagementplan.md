@@ -129,7 +129,7 @@ Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Inf
 Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführten Analysen und deren zugrundeliegenden Daten und Metadaten
 
 #### A. Publikation, Verfügbarmachung der Daten
-Bei den publizierten Daten handelt es sich, um synthetische Daten, wir planen diese Daten sowie den von uns geschriebenen Code im vollen Umfang auf Anfrage verfügbar zu machen. Wir stimmen mit der Deklaration des an der Universität Stanford beheimateten WaveLabs überein die besagt, dass die Beschreibung der Vorgehensweise und Darstellung der Ergebnisse lediglich Werbung für die
+Bei den publizierten Daten handelt es sich, um Daten des Krebszentrum "Gesund werden". Mit der Genehmigung des Krebszentrums, planen wir diese Daten sowie den von uns geschriebenen Code im vollen Umfang verfügbar zu machen. Wir stimmen mit der Deklaration des an der Universität Stanford beheimateten WaveLabs überein die besagt, dass die Beschreibung der Vorgehensweise und Darstellung der Ergebnisse lediglich Werbung für die
 wissenschaftliche Arbeit sind zu deren Umfang die gesamten notwendigen Bausteine gehören die zur Reproduktion jedes einzelnen Ergebnisses benötigt werden. Die Nutzungsbedingungen entsprechen der Apache 2.0 Lizenz.
 
 #### B. Langzeitarchivierung
