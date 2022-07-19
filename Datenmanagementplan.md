@@ -17,8 +17,8 @@ Projektname | DMA2022DataProjectB
 Projekttitel |Analyse von Brustkrebsdaten
 Projektbeschreibung mit Datensatzbeschreibung | Studie über Patienten, die an Brustkrebs erkrankt sind und einen korrolierenden Erkrankungszustand zueinander aufweisen, auch die gleiche Behandlung bzw. Medikation erhalten
 Projektlaufzeit |von 02.06.2022 bis 21.07.2022
-Datum der Erstellung/Änderung DMP | 07.07.2022
-Version | 2.0
+Datum der Erstellung/Änderung DMP | 19.07.2022
+Version | 3.0
 </div></b>
 
 ***
@@ -45,16 +45,15 @@ Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspei
 
 Wir sind ein Pharmaunternehmen und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.
 
-Die Daten, die wir vom Krebszentrum erhalten habe, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe):
+Die Daten, die wir vom Krebszentrum erhalten haben, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 
-Die Qualität der Daten wurde in dem Anschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
+Die Qualität der Daten wurde in dem Abschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
 
-Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen. Alle durchgeführte Schritte sind in folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb). 
+Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen. Alle durchgeführte Schritte sind in folgenden Notebook [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) aufgeführt. 
 
 Alle Transformationen mit der Daten sind im Anschnitt [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
-
 
 #### C. Maßnahmen zur Qualitätssicherung
 Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) dokumentiert.
@@ -103,7 +102,7 @@ Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Inf
      Die Tabelle beinhaltet Informationen zu der Kondition von Patienten. Ein Patient wird hierbei über das 
      Attribut id aus der Tabelle Patient identifiziert. Die Kondition des ist notiert als eine SNOMED CT id und  
      durch das Attribut Beschreibung (DESCRIPTION) in Schrift notiert.
-     Spalte Encounters -->?
+ 
 
   3. Tabelle [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
 
@@ -111,7 +110,7 @@ Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Inf
      Hierbei kann ein Patient auch mehrmals referenziert werden, da unterschiedliche Konditionen vorliegen 
      können oder bei wiederauftreten eine erneute Behandlung erforderlich ist. Das Vorgehen wird durch eine 
      SNOMED CT (Procedure) Id und deren korrespondieren Beschreibung festgehalten.
-     Spalte Encounters -->?
+    
 
  4.  Tabelle [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
 
@@ -119,6 +118,12 @@ Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Inf
      die ID eines Patienten hinsichtlich eines Datums beschrieben durch das Attribut Datum (DATE). Das 
      Attribut Bechreibung (Description) enthält einen Wert zur Beschreibung des Zustandes eines Patienten ( 
      Wertebereich [QALY, DALY, QOLS] ) und dem berechnete Wert (VALUE).
+
+ 5.  Tabelle [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+
+     Die Tabelle beinhaltet Informationen zu den Medikamenten eines Patienten gekenzeichnet durch 
+     die ID eines Patienten und die Attributen START und STOP in welche Periode/Zeit die Medikamenten genommen wurden. Das 
+     Attribut Beschreibung (Description) enthält den Name des Medikaments.
 
 ### 3.4. Data Sharing
 Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführten Analysen und deren zugrundeliegenden Daten und Metadaten
