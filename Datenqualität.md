@@ -35,7 +35,7 @@ Das Ergebnis kann man hier sehen:
 
 # Ausreißer identifizieren
 
-Im Zuge des Studiums der Daten, sollten auch Ausreißer identifiziert werden. Dies kann beispielsweise mit der `plotly.express`-Bibliothek umgesetzt werden. 
+Im Zuge der Studie der Krebsdaten, sollten auch Ausreißer identifiziert werden. Dies kann beispielsweise mit der `plotly.express`-Bibliothek umgesetzt werden. 
 
 Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTALCOST_:
 
@@ -48,10 +48,6 @@ Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTA
 <br/>
 <br/>
 
-##  Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing
 
-
-## Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis
-https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualität
 
 
