@@ -114,16 +114,16 @@ Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Inf
 
  4.  Tabelle [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
 
-     Die Tabelle beinhaltet Informationen zu den medizinische Obversationen eines Patienten gekenzeichnet durch 
+     Die Tabelle beinhaltet Informationen zu den medizinische Obversationen eines Patienten gekennzeichnet durch 
      die ID eines Patienten hinsichtlich eines Datums beschrieben durch das Attribut Datum (DATE). Das 
      Attribut Bechreibung (Description) enthält einen Wert zur Beschreibung des Zustandes eines Patienten ( 
      Wertebereich [QALY, DALY, QOLS] ) und dem berechnete Wert (VALUE).
 
  5.  Tabelle [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
 
-     Die Tabelle beinhaltet Informationen zu den Medikamenten eines Patienten gekenzeichnet durch 
-     die ID eines Patienten und die Attributen START und STOP in welche Periode/Zeit die Medikamenten genommen wurden. Das 
-     Attribut Beschreibung (Description) enthält den Name des Medikaments.
+     Die Tabelle beinhaltet Informationen zu den Medikamenten eines Patienten gekennzeichnet durch 
+     die ID eines Patienten und die Attributen START und STOP in welcher Periode/Zeit die Medikamenten genommen wurden. Das 
+     Attribut Beschreibung (Description) enthält den Namen des Medikaments.
 
 ### 3.4. Data Sharing
 Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführten Analysen und deren zugrundeliegenden Daten und Metadaten
