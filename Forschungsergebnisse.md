@@ -27,6 +27,6 @@ _Abbildung 3: Durchgeführte Prozeduren bei der Erkrankung Coronary Heart Diseas
 
 ***
 
-Wir betrachten näher die Patienten, die als Krankheit Malignant neoplasm of breast haben. Wir wollen wissen, welche Zusammenhänge bei diesen Patienten bei der Behandlungen haben.
+Wir betrachten näher die Patienten, die als Krankheit Malignant neoplasm of breast haben. Wir wollen wissen, welche Zusammenhänge diese Patienten bei der Behandlungen haben.
 
 
