@@ -11,7 +11,6 @@
   * [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
   * [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
   * [Gesamt Tabellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen)
-
 * [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess)
   * [mappingtabelle patients_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-patients_new) 
   * [mappingtabelle conditions_new](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-conditions_new) 
