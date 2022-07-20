@@ -33,3 +33,17 @@ Wir betrachten näher die Patienten, die als Krankheit Malignant neoplasm of bre
 
 _Abbildung 4: Balkendiagramm über die Medikamente, die Patienten mit der Erkrankung Malignant neoplasm of breast erhalten haben_
 
+
+***
+
+# Hypothese
+
+Weisen die Patienten, die an Brustkrebs erkrankt, auf die gleiche Behandlung bzw. Medikation, wenn sieden gleichen Erkrankungsstand haben?
+
+Da wir ein Pharmaunternehmen sind, haben wir die Interessen die Medikationen der Patienten analysieren zu können. Wir haben die Patienten mit der Erkrankung Malignant neoplasm of breast ausgewählt und auf die Ähnlichkeit der Behandlung mit Medikamenten analysiert. Zu diesem Zweck haben wir die Patienten nach verschiedenen Annahmen über die Medikamenteneinnahme gruppiert. Hierfür haben wir die Methode zur Berechnung der Kosten angewendet. Die Kosten werden für eine Reihe von K-Werten dar. In diesem Fall k ist die Anzahl von der Gruppen, was auch Clustern genannt wird. Die Kosten sind die Summe aller Unterschiede zwischen den Clustern. Die 
+
+<img width="523" alt="image" src="https://user-images.githubusercontent.com/38420485/179945071-7f4ee26b-75ad-43f3-a847-99b8f3592b17.png">
+
+_Abbildung 5: Kosten gegenüber der Anzahl der Cluster_
+
+
