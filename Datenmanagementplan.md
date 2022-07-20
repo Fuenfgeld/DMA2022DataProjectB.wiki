@@ -15,7 +15,7 @@ Projekt |Beschreibung
 -- | --
 Projektname | DMA2022DataProjectB
 Projekttitel |Analyse von Brustkrebsdaten
-Projektbeschreibung mit Datensatzbeschreibung | Studie über Patienten, die an Brustkrebs erkrankt sind und einen korrolierenden Erkrankungszustand zueinander aufweisen, auch die gleiche Behandlung bzw. Medikation erhalten
+Projektbeschreibung mit Datensatzbeschreibung | Studie über Patienten, die an Brustkrebs erkrankt sind und vergleichbare Krankheitszustände vorweisen, mit der Forschungsfrage, ob diese auch die gleiche Behandlung bzw. Medikation erhalten
 Projektlaufzeit |von 02.06.2022 bis 21.07.2022
 Datum der Erstellung/Änderung DMP | 19.07.2022
 Version | 3.0
@@ -39,99 +39,102 @@ Forscher, Datenmanager | Ahmad Al-Taie  |Datenmanagementorganisation, Datenspei
 ***
 
 ## 3. Datenmanagement
-### 3.1. Datenerhebung (Daten generieren und bearbeiten)
+### 3.1. Datenerhebung 
 
 #### A. Beschreibung der zu erhebenden Forschungsdaten
 
-Wir sind ein Pharmaunternehmen und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.
+Wir sind das Pharmaunternehmen _Health future_ und haben vor, eine Studie über das Krankheitsbild von Brustkrebspatienten durchzuführen, mit dem Ziel Informationen über die Diagnosen, Vorgehensweisen und Medikamente zu erhalten, um somit Zusammenhänge zwischen der Diagnose und der Behandlung zu identifizieren und zu verstehen. 
 
-Die Daten, die wir vom Krebszentrum erhalten haben, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
+Die Daten, die wir vom Krebszentrum erhalten haben, befinden sich in Google Drive im Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe).
 
 #### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 
-Die Qualität der Daten wurde in dem Abschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit finden sich im [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten).
+Die Qualität der Daten wurde im Abschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit findet sich im Abschnitt [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) wieder.
 
-Die Daten aus der ausgewählten Tabellen werden mithilfe sqlite in eine Datenbank für weitere Analyse geladen. Alle durchgeführte Schritte sind in folgenden Notebook [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) aufgeführt. 
+Die Daten der ausgewählten Tabellen werden mithilfe von SQLite in eine Datenbank für die weitere Analyse geladen. Alle durchgeführten Schritte sind im folgenden Notebook [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) enthalten. 
 
-Alle Transformationen mit der Daten sind im Anschnitt [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
+Alle Datentransformationen sind im Abschnitt [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
 
 #### C. Maßnahmen zur Qualitätssicherung
 Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) dokumentiert.
 
-### 3.2. Datenspeicherung und Datenzugriff (erster Entwurf, wird fortlaufend angepasst)
+### 3.2. Datenspeicherung und Datenzugriff
  
-Datenspeicherung: Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. im [Github-Repo](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) abgelegt sind.
+Die Datenspeicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. im [Github-Repo](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) abgelegt sind.
  
-Schreibzugriff auf die Shared-Drive Funktionen erhalten die Mitglieder der Studie.
-Nach erfolgreichem ETL-Vorgang, erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einen öffentlich zugänglichen Google-Drive-Ordner/Github.
+Den Schreibzugriff auf die Shared-Drive Funktionen erhalten lediglich die Mitglieder der Studie.
+Nach erfolgreichem ETL-Vorgang erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einem Google-Drive-Ordner/Github.
 
 Die Daten sind eindeutig identifizierbar.
 
 Versionierung: 
-Auf Github sind die Daten durch Githubs Versionierungsmechanismus versioniert. 
+Die Daten werden durch Githubs Versionierungsmechanismus automatisch versioniert. 
 Auf Google Drive sind die Daten nicht versioniert, liegen also stets nur in der aktuellsten Form in Google Drive vor.
 
 Organisation und Dokumentation:
 Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub.
-Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf [GitHub](https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1).
+Die Projektorganisation erfolgt mittels Aufgabenzuweisungen auf der Kaban-Tafel im [GitHub](https://github.com/Fuenfgeld/DMA2022DataProjectB/projects/1).
 
 Datenerhaltung/Sicherungskopie:
 Die Daten auf Google Drive und GitHub werden von den Betreibern Google/Github gesichert, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen. Zusätzliche Sicherungskopien werden nicht angelegt, jedoch sind die Rohdaten ebenfalls auf den lokalen Rechnern der Gruppenmitglieder gespeichert.
 
 Zugriffssicherheit: 
-Sowohl die Daten, welche auf Github abgelegt sind als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die Gruppenmitglieder (in Github hat außerdem noch Maximilian Fünfgeld als Ersteller des Repositoriums Schreibzugriff). 
+Sowohl die Daten, welche auf Github abgelegt sind, als auch die Google-Drive-Daten sind öffentlich einsehbar, Schreibzugriff haben in beiden Fällen jedoch nur die [Gruppenmitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectB/graphs/contributors). 
 Eine Verschlüsselung erfolgt, der Einfachheit halber, nicht.
 
 
 [1] Data Warehouse: eine für Analysezwecke optimierte zentrale Datenbank, die Daten aus mehreren, in der Regel heterogenen Quellen zusammenführt
 
-### 3.3. Datendokumentation und Metadaten erstellen
+### 3.3. Datendokumentation und Metadaten 
 A. Dokumentation der Forschungsdaten
-Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Informationsgehaltes und der Schemata sowie Metatdaten. 
+Es folgt eine kurze Beschreibung der verwendeten Tabellen hinsichtlich deren Informationsgehaltes und der Schemata sowie der Metadaten. 
 
-  1. Tabelle [Patients](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+  1. Tabelle [patients](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/patients)
 
-     Die Tabelle beinhaltet Informationen zu einem Patienten, welcher durch das Attribut id identifiziert 
+     Die Tabellenzeilen beinhaltet Informationen zu einem Patienten, welcher durch das Attribut _id_ identifiziert 
      eindeutig beschrieben wird. Weiterhin finden sich personenbezogene Daten wie Vor- und Nachname, 
      Geschlecht und vollständige Adresse. Des Weiteren auch zwei Attribute bezüglich Krankenversicherung des 
      jeweiligen Patienten welche Informationen zu den Krankeversicherungskosten (HEALTHCARE_EXPENSES) und 
      abgedeckten Krankenversicherungskosten (HEALTHCARE_COVERAGE) findet.
 
-  2. Tabelle [Condition](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+  2. Tabelle [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions)
 
-     Die Tabelle beinhaltet Informationen zu der Kondition von Patienten. Ein Patient wird hierbei über das 
-     Attribut id aus der Tabelle Patient identifiziert. Die Kondition des ist notiert als eine SNOMED CT id und  
-     durch das Attribut Beschreibung (DESCRIPTION) in Schrift notiert.
+     Die Tabelle beinhaltet Informationen zu der Krankheitszustand von Patienten. Ein Patient wird hierbei über das 
+     Attribut Id aus der Tabelle patients identifiziert. Der Krankheitszustand des Patienten ist notiert als eine [SNOMED-CT](https://www.snomed.org/) Id 
+     und durch das Attribut Beschreibung (DESCRIPTION) in Schrift notiert.
  
 
-  3. Tabelle [Procedures](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+  3. Tabelle [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
 
-     Die Tabelle beinhaltet Infornmationen zu den Vorgehen bei entsprechender Krankheit eines Patienten. 
-     Hierbei kann ein Patient auch mehrmals referenziert werden, da unterschiedliche Konditionen vorliegen 
-     können oder bei wiederauftreten eine erneute Behandlung erforderlich ist. Das Vorgehen wird durch eine 
-     SNOMED CT (Procedure) Id und deren korrespondieren Beschreibung festgehalten.
+     Die Tabelle beinhaltet Infornmationen zum Vorgehen bei entsprechender Krankheit eines Patienten. 
+     Hierbei kann ein Patient auch mehrmals referenziert werden, da unterschiedliche Krankheitszustände vorliegen 
+     können oder bei wiederauftretender, erneuter Behandlung erforderlich sind. Das Vorgehen wird durch eine 
+     [SNOMED-CT](https://www.snomed.org/) (Procedure) Id und deren korrespondieren Beschreibung festgehalten.
     
 
- 4.  Tabelle [Observations](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+ 4.  Tabelle [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
 
-     Die Tabelle beinhaltet Informationen zu den medizinische Obversationen eines Patienten gekennzeichnet durch 
-     die ID eines Patienten hinsichtlich eines Datums beschrieben durch das Attribut Datum (DATE). Das 
-     Attribut Bechreibung (Description) enthält einen Wert zur Beschreibung des Zustandes eines Patienten ( 
+     Die Tabelle beinhaltet Informationen zu den medizinische Behandlungen eines Patienten und wird durch 
+     die Id eines Patienten zu einem Zeitraum gekennzeichnet, welches durch das Attribut Datum (DATE) beschrieben wird. Das 
+     Attribut Bechreibung (Description) enthält Information zum Zustand eines Patienten ( 
      Wertebereich [QALY, DALY, QOLS] ) und dem berechnete Wert (VALUE).
 
- 5.  Tabelle [Medications](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe)
+ 5.  Tabelle [medications](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/medications)
 
-     Die Tabelle beinhaltet Informationen zu den Medikamenten eines Patienten gekennzeichnet durch 
-     die ID eines Patienten und die Attributen START und STOP in welcher Periode/Zeit die Medikamenten genommen wurden. Das 
+     Die Tabelle beinhaltet Informationen zu den Medikamenten eines Patienten und wird durch 
+     die Id eines Patienten gekennzeichnet. Die Attribute START und STOP beschreiben in welcher Periode/Zeit die Medikamenten eingenommen wurden. Das 
      Attribut Beschreibung (Description) enthält den Namen des Medikaments.
 
 ### 3.4. Data Sharing
 Data Sharing beschreibt den Umgang mit Anfragen auf Einsicht in die von uns durchgeführten Analysen und deren zugrundeliegenden Daten und Metadaten
 
 #### A. Publikation, Verfügbarmachung der Daten
-Bei den publizierten Daten handelt es sich, um Daten des Krebszentrums "Gesund werden". Mit der Genehmigung des Krebszentrums, planen wir diese Daten sowie den von uns geschriebenen Code in vollem Umfang verfügbar zu machen. Wir stimmen mit der Deklaration des an der Universität Stanford beheimateten WaveLabs überein die besagt, dass die Beschreibung der Vorgehensweise und Darstellung der Ergebnisse lediglich Werbung für die
-wissenschaftliche Arbeit sind zu deren Umfang die gesamten notwendigen Bausteine gehören die zur Reproduktion jedes einzelnen Ergebnisses benötigt werden. Die Nutzungsbedingungen entsprechen der Apache 2.0 Lizenz.
+Bei den publizierten Daten handelt es sich um Daten des Krebszentrums "Gesund werden". Mit der Genehmigung des Krebszentrums, planen wir diese Daten sowie den von uns geschriebenen Code in vollem Umfang verfügbar zu stellen. Wir stimmen mit der Deklaration des an der Universität Stanford beheimateten WaveLabs überein, die besagt, dass die Beschreibung der Vorgehensweise und Darstellung der Ergebnisse lediglich Werbung für die
+wissenschaftliche Arbeit sind, zu deren Umfang die gesamten notwendigen Bausteine gehören die zur Reproduktion jedes einzelnen Ergebnisses benötigt werden. Die Nutzungsbedingungen entsprechen der Apache 2.0 Lizenz.
 
 #### B. Langzeitarchivierung
 Wir möchten die Daten nach den FAIR Prinzipien auf lange Frist zugänglich machen. Die FAIR Prinzipien werden von den G20 Staaten und einer Reihe von renommierten Universitäten unterstützt. Die Prinzipien geben vor, dass man die gewünschten Daten innerhalb des Datensatzes leicht auffinden kann und diese dem Nutzer zugänglich sind, weiterhin sollen die Daten auf eine Art und Weise formatiert und beschrieben sein, welche deren Nutzung in Applikationen ohne große Hindernissen möglich machen. Die Daten müssen außerdem domänenspezifische 
 Standards erfüllen (wie z.B einen hinreichenden Schutz der Privatsphäre und domänenkonforme Benennung) die deren Wiederverwendung in anderen Projekten begünstigen.
+
+Die gute, wissenschaftliche Praxis der [DFG](https://de.wikipedia.org/wiki/Deutsche_Forschungsgemeinschaft) sieht vor, dass die Forschungsdaten für mindestens 10 Jahre archiviert werden. Aufgrund der Kooperation mit der Hochschule Mannheim erfolgt die Archivierung in der hochschulinternen Cloud der Hochschule Mannheim. 
+
