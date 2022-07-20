@@ -7,6 +7,7 @@ Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
 3. Identifikation der Abhängigkeit der Daten in den Tabellen. Die Daten und ihre Abhängigkeit sind im [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) beschrieben.
 4. Durchführung der notwendigen Schritten zur Transformation der Daten in das Sternschema.
 
+[ETL-Prozess](https://www.itwissen.info/lex-images/ETL-Prozess-Extraktion-Transformation-Ladung.png)
 
 # Dokumentation der Schritte zur Erstellung des Datenschemas
 
