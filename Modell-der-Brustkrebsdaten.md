@@ -1,11 +1,11 @@
 
 # Einleitung
 
-Wir sind ein Pharmaunternehmen _Health future_ und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.   
+Wir sind das Pharmaunternehmen _Health future_ und sind daran interessiert, den Prozess der Heilung von Patienten mit Krebserkrangungen besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" in Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamente zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu identifizieren und zu verstehen. Wir wollen untersuchen, ob die Patienten mit gleicher Diagnose auch die gleiche Behandlung erfahren. In unserer Studie fokussieren wir uns auf die Patienten mit Brustkrebs.   
 
-Die Daten, die wir vom Krebszentrum erhalten habe, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe):
+Die Daten, die wir vom Krebszentrum erhalten haben, befinden sich in Google Drive im Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe):
 
-Zur Verfügung wurden uns die folgenden Tabellen gestellt:
+Die folgenden Tabellen wurden uns zur Verfügung gestellt :
 
 Datei | Beschreibung
 -- | --
@@ -19,31 +19,31 @@ immunizations.csv | Patientenbezogene Impfdaten
 medications.csv | Patientenbezogene Medikamentendaten
 observations.csv | Patientenbezogene Messwerte wie Laborparameter und Vitalzeichen
 organizations.csv | Organisationsbezogene Daten zu Kliniken und Ambulanzen
-patients.csv | Patientendaten Masterdatei
+patients.csv | Patientendaten 
 payer_transitions.csv | Versicherungsbezogene Patientendaten
-payers.csv | Zahlungsbezogene Daten.
-procedures.csv | Patientenbezogene Daten zu Operationen und Prozeduren
-providers.csv | Arzt- und Krankenhaubezogene Registerdaten
+payers.csv | Zahlungsbezogene Daten
+procedures.csv | Patientenbezogene Daten über Operationen und Prozeduren
+providers.csv | Arzt- und Krankenhausbezogene Registerdaten
 supplies.csv | Verbrauchsmaterialen
 
-Die *.csv Dateien careplans und disease enthalten keine Information, daher nehmen wir die Datei conditions als Erkrankungszustand. Zusätzlich wählen wir für unsere Untersuchung die Dateien: medications, procedures, observations. Auch die Tabelle patients, mit den patientenbezogenen Daten, benötigen wir für die Studie.
+Die *.csv Dateien _careplans_ und _disease_ enthalten keine Informationen, daher nehmen wir die Datei _conditions_ als Erkrankungszustand. Zusätzlich wählen wir für unsere Untersuchung die Dateien: _medications, procedures, observations_. Auch die Tabelle _patients_, mit den patientenbezogenen Daten, benötigen wir für unsere Studie.
 
 
 ***
 
 # Datenbank Implementierung
 
-Die ausgewählte *.csv Dateien werde in SQLITE-Datenbank geladen. Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. 
+Die ausgewählten *.csv Dateien werden in eine SQLITE-Datenbank geladen. Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. 
 
 ## SQL-Code
 
-Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb)
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich im folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb)
 
 ## Datentypen und Schlüsselbeziehungen
 
-Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/sqliteDatabaseUnitTest.py), dass alle Daten der *.csv Dateien in die Datenbank eingetragen werden. Alle Attribute in jeder Tabelle werden untersucht, um einen sinnvollen Datentypen dafür auszuwählen. Alle Tabellen haben eine Verbindung durch Attribute patients_ID.
+Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/sqliteDatabaseUnitTest.py), dass alle Daten der *.csv Dateien in die Datenbank eingetragen werden. Alle Attribute in jeder Tabelle werden untersucht, um einen sinnvollen Datentypen dafür auszuwählen. Alle Tabellen haben eine Verbindung zur Tabelle _patients_ durch das Attribut patients_ID.
 
-## Detaillierte Information über die einzelnen Tabellen
+## Detaillierte Informationen über die einzelnen Tabellen
 
 * [patients](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/patients)
 * [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/conditions)
@@ -51,10 +51,6 @@ Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.c
 * [procedures](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/procedures)
 * [observations](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/observations)
 
-Die Tabellen in der Datenbank enthalten die gleichen Namen. Den Zusammenhang zwischen den Daten ist mit dem ER-Diagramm visualisiert:
+Die Tabellen in der Datenbank besitzen die gleichen Namen. Der Zusammenhang zwischen den Daten ist mit dem ER-Diagramm abgebildet:
 
 ![Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Brustkrebsdaten.png) 
-
-
-
-
