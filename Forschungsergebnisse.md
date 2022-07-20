@@ -38,7 +38,7 @@ _Abbildung 4: Balkendiagramm über die Medikamente, die Patienten mit der Erkran
 
 # Hypothese
 
-Weisen die Patienten, die an Brustkrebs erkrankt, auf die gleiche Behandlung bzw. Medikation, wenn sieden gleichen Erkrankungsstand haben?
+Weisen die Patienten, die an Brustkrebs erkrankt, auf die gleiche Behandlung bzw. Medikation, wenn sie den gleichen Erkrankungsstand haben?
 
 Da wir ein Pharmaunternehmen sind, haben wir die Interessen die Medikationen der Patienten analysieren zu können. Wir haben die Patienten mit der Erkrankung _Malignant neoplasm of breast_ ausgewählt und auf die Ähnlichkeit der Behandlung mit Medikamenten analysiert. Zu diesem Zweck haben wir die Patienten nach verschiedenen Annahmen über die Medikamenteneinnahme gruppiert. Hierfür haben wir die Methode zur Berechnung der Kosten angewendet. Die Kosten werden für eine Reihe von K-Werten dar. In diesem Fall k ist die Anzahl von der Gruppen, was auch Clustern genannt wird. Die Kosten sind die Summe aller Unterschiede zwischen den Clustern. Die _Abbildung 5_ zeigt, dass die optimale Anzahl der Cluster 3 ist.
 
