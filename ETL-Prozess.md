@@ -6,9 +6,8 @@ Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
 2. Untersuchung der erhaltenen Informationen auf kritische Daten, die wegen Datenmissbrauch und Sicherheitsstandards anonymisiert oder gelöscht werden müssen. In der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) ist die Risikoanalyse beschrieben. 
 3. Identifikation der Abhängigkeit der Daten in den Tabellen. Die Daten und ihre Abhängigkeit sind im [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) beschrieben.
 4. Durchführung der notwendigen Schritten zur Transformation der Daten in das Sternschema.
-
-
-
+<br>
+<br>
 ![](https://www.itwissen.info/lex-images/ETL-Prozess-Extraktion-Transformation-Ladung.png)
 
 # Dokumentation der Schritte zur Erstellung des Datenschemas
