@@ -1,7 +1,7 @@
 
 # Einleitung
 
-Wir sind ein Pharmaunternehmen und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.   
+Wir sind ein Pharmaunternehmen _Health future_ und sind daran interessiert, den Prozess der Heilung von den Patienten mit Krebskrankheiten besser zu verstehen. Dafür stehen wir mit dem Krebszentrum "Gesund werden" im Verbindung. Unser Ziel ist es die Daten über die Diagnosen, Prozeduren und Medikamenten zu erhalten, um die Zusammenhänge zwischen der Diagnose und den Behandlungen zu indizieren und verstehen. Wir wollen untersuchen, ob die Patienten mit gleichen Diagnosen auch gleich Behandlungen haben. In unsere Studie fokussieren wir uns auf die Patienten mit Brustkrebs.   
 
 Die Daten, die wir vom Krebszentrum erhalten habe, befinden sich in Google Drive in der Ordner [Brustkrebs Daten](https://drive.google.com/drive/u/1/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe):
 
