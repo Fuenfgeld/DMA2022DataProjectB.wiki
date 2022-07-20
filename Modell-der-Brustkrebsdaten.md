@@ -33,7 +33,7 @@ Die *.csv Dateien _careplans_ und _disease_ enthalten keine Informationen, daher
 
 # Datenbank Implementierung
 
-Die ausgewählten *.csv Dateien werden in eine SQLITE-Datenbank geladen. Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. 
+Die ausgewählten *.csv Dateien werden in eine SQLite-Datenbank geladen. Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. 
 
 ## SQL-Code
 
