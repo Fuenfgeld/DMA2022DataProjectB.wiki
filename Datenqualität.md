@@ -50,5 +50,6 @@ Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTA
 
 ## Schlussfolgerung
 
-
-
+Die Datenprüfung hat gezeigt, dass das Attribut Id als Primärschlüssel genutzt werden kann. 
+Mit der Hilfe des Attributs Id sind die Patienten eindeutig identifizierbar. Die Tabelle conditions enthält nur zu einem Teil der Patienten die Krankeheitszustände. 
+Wir analysieren lediglich Patienten, die einen Krankheitszustand vorweisen. 
