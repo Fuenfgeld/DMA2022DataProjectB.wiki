@@ -53,7 +53,7 @@ Die Qualität der Daten wurde im Abschnitt [Datenqualität](https://github.com/F
 
 Die Daten der ausgewählten Tabellen werden mithilfe von SQLite in eine Datenbank für die weitere Analyse geladen. Alle durchgeführten Schritte sind im folgenden Notebook [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) enthalten. 
 
-Alle Datentransformationen sind im Abschnitt [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
+Alle Datentransformationen sind im Abschnitt [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
 
 #### C. Maßnahmen zur Qualitätssicherung
 Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenschutzfolgeabschätzung) dokumentiert.
