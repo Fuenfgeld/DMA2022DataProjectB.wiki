@@ -48,6 +48,7 @@ Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTA
 <br/>
 <br/>
 
+## Schlussfolgerung
 
 
 
