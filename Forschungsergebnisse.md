@@ -46,7 +46,7 @@ Da wir ein Pharmaunternehmen sind, haben wir die Interessen die Medikationen der
 
 _Abbildung 5: Kosten in Abhängigkeit von der Anzahl der Cluster_
 
-Mit dem [K-Nächste-Nachbarn-Algorithmus](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) teilen wir die Patienten in 3 Cluster auf. Auf der _Abbildung 6_ ist es zu sehen, dass wir zwei verschiedenen Gruppen (Cluster) auf dem Hinblick der Medikation erhalten haben und der dritte Gruppe (Cluster) eher auf einen Ausreiße in der Daten aufweist. Daraus folgt, dass die Patienten in zwei Gruppen aufteilen konnten, was auf die Korrelation zwischen der Behandlungen zurückführt.
+Mit dem [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering) teilen wir die Patienten in 3 Cluster auf. Auf der _Abbildung 6_ ist es zu sehen, dass wir zwei verschiedenen Gruppen (Cluster) auf dem Hinblick der Medikation erhalten haben und der dritte Gruppe (Cluster) eher auf einen Ausreiße in der Daten aufweist. Daraus folgt, dass die Patienten in zwei Gruppen aufteilen konnten, was auf die Korrelation zwischen der Behandlungen zurückführt.
 
 <img width="904" alt="image" src="https://user-images.githubusercontent.com/38420485/179947276-a2f25a7d-f55b-4869-88be-9ab56ba1d10f.png">
 
