@@ -21,9 +21,13 @@ Um die Datenanalyse durchzuführen kann die Datei  [BreastCancer.ipynb](https://
 Um das Projekt lokal zu Initialisieren wird empfohlen einen Ordner lokal zu erstellen der beispielhaft den Namen DMA2022DataProjectB trägt. In diesem Ordner soll dann die Datei [start.sh](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Testing/start.sh) hinzugefügt werden. Anschließend kann eine beliebige ENtwicklungsumgebung geöffnet werden und in der Linux-Konsole der Entwicklungsumgebung gestartet werden. Hierzu muss folgender Befehl ausgeführt werden `./start.sh`. Zu beachten ist das der angezeigte Pfad der Konsole auf den erstellten Ordner mit der vorhandenen Shellskript Datei zeigen muss. Um dies zu überprüfen kann der Befehl `ls` ausgeführt werden, welcher zur Anzeige von Dateien und Unterordnern in dem aktuell befindlichen Ordner dient. Weiterhin wird vorrausgesetzt das Git als Werkzeug lokal auf dem Rechner installiert wurde, anderfalls kann dies über die offzielle [Webseite](https://git-scm.com/downloads) heruntergeladen werden. 
 Nach Ausführung des Befehls sollte sich die Projektstrukturs aus dem [DMA2022DataProjectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) lokal auf dem Rechner wiederfinden.
 
-## Versionierung
+## Abhängigkeiten
 
-Bibliothek | Version | Beschreibung |
----------- | ------- | ------------ |
-[pandas](https://pandas.pydata.org/)| 1.4.3 | Verarbeitung und Analyse von Daten
-[Sqlite](https://www.sqlite.org/index.html) | 3.31.1 | DBMS zur Persistierung der Brustkrebsdaten
+- Python >= 3.7
+- sqlite3 = 1.3.5
+- pandas = 1.3.5
+- matplotlib = 3.2.2
+- seaborn = 0.11.2
+- scikit-learn = 1.0.2
+- kmodes = 0.12.1
+- plotly = 5.5.0
