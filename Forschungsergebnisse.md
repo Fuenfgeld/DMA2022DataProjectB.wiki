@@ -42,7 +42,7 @@ _Abbildung 4: Balkendiagramm über die Medikamentengabe an Brustkrebspatienten_
 Forschungsfrage: Erhalten, an Brustkrebs erkrankte Patienten mit vergleichbarem Krankheitszustand, die gleiche Behandlung bzw. Medikation?
 
 Als Pharmaunternehmen interessiert uns vor Allem die Analyse der Medikation der unterschiedlichen Patienten. Wir haben die Brustkrebspatienten (_Malignant neoplasm of breast_) ausgewählt und die Ähnlichkeit der Behandlung mit Medikamenten analysiert. Zu diesem Zweck haben wir die Patienten nach verschiedenen Kriterien über die Medikamentengabe gruppiert. Hierfür haben wir das [k-means-Verfahren](https://de.wikipedia.org/wiki/K-Means-Algorithmus) genutzt und die sog. [Methode zur Berechnung der Kosten](https://www.analyticsvidhya.com/blog/2021/06/kmodes-clustering-algorithm-for-categorical-data/) angewandt.  Das k-means-Verfahren ist ein unüberwachtes Lernverfahren, welches zusammenhängende Gruppen (Cluster genannt) zusammenfügt und sie von anderen zusammenhängende Gruppen trennt. Wir haben die Kosten für eine Reihe von K-Werten berechnet. Der Parameter K entspricht der Anzahl an Gruppen (= Cluster). Die entstehenden Kosten entsprechen der Summe aller Unterschiede zwischen den Clustern. 
-_Abbildung 5_ zeigt, dass die optimale Anzahl der Cluster 3 ist.
+_Abbildung 5_ zeigt, dass die optimale Anzahl an Clustern 3 ist.
 
 <img width="520" alt="image" src="https://user-images.githubusercontent.com/38420485/179988488-ddaae5e7-11e9-47b0-8a2a-fa70a11fb141.png">
 
