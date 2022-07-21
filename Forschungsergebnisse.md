@@ -55,4 +55,4 @@ Mit dem [k-means clustering](https://de.wikipedia.org/wiki/K-Means-Algorithmus) 
 _Abbildung 6: Darstellung der Clustern mit Blick auf die Medikamente_
 
 
-Somit lässt sich zusammenfassend sagen, dass die Forschungsfrage positiv beantwortet werden kann. Nach Analyse der Medikamentengabe, kann attestiert werden, dass Pateienten mit gleichem oder vergleichbarem Krankheitszustand die gleiche Medikation erhielten. Diese Prüfung erfolgte für Patienten mit Brustkrebserkrankungen.
+Somit lässt sich zusammenfassend sagen, dass die Forschungsfrage positiv beantwortet werden kann. Nach Analyse der Medikamentengabe, kann attestiert werden, dass Pateienten mit gleichem oder vergleichbarem Krankheitszustand die gleiche Medikation erhielten. Diese gilt zumindest für Patienten mit Brustkrebserkrankungen.
