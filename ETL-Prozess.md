@@ -46,4 +46,4 @@ Die Faktentabelle _patient_careplans_ entsteht, indem wir nur die Patienten mit 
 ![Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Daten_schema/Sternschema.png) 
 
 
-Die Transaktionen der Daten werden im folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) durchgeführt.
+Die Transaktionen der Daten werden im folgenden Notebook: [Transform.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Transform.ipynb) durchgeführt.
