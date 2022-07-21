@@ -24,7 +24,7 @@ Nach Ausführung des Befehls sollte sich die Projektstrukturs aus dem [DMA2022Da
 ## Abhängigkeiten
 | Bibliothek  | Version     | Beschreibung|
 | ----------- | ----------- |-------------|
-| Python      | 3.7         |             |
+| Python      | 3.7         | Programmiersprache            |
 | sqlite3     | 1.3.5       | Datenbank            |   
 | pandas      | 1.3.5       | Datenanalyse            |
 | matplotlib  | 3.2.2       | Visualisierung           |   
