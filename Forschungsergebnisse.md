@@ -27,7 +27,7 @@ _Abbildung 3: Durchgeführte Verfahren bei *koronaren Herzkrankheiten* (Coronary
 
 ***
 
-Nun betrachten wir, an Brustkrebs erkrankte, Patienten etwas näher. Uns interessiert in welchem Zusammenhang die Behandlungen der Patienten zueinander stehen. 
+Nun betrachten wir, an Brustkrebs erkrankte Patienten etwas näher. Uns interessiert in welchem Zusammenhang die Behandlungen der Patienten zueinander stehen. 
 
 
 ![image](https://user-images.githubusercontent.com/38420485/179843679-1b3a0063-8332-4c87-a341-9da358f57958.png)
@@ -39,9 +39,9 @@ _Abbildung 4: Balkendiagramm über die Medikamentengabe an Brustkrebspatienten_
 
 # Hypothese
 
-Erhalten, an Brustkrebs erkrankte, Patienten mit vergleichbarem Krankheitszustand, die gleiche Behandlung bzw. Medikation?
+Forschungsfrage: Erhalten, an Brustkrebs erkrankte Patienten mit vergleichbarem Krankheitszustand, die gleiche Behandlung bzw. Medikation?
 
-Als Pharmaunternehmen interessiert uns vor Allem die Analyse der Medikation der Patienten. Wir haben die Brustkrebspatienten (_Malignant neoplasm of breast_) ausgewählt und auf die Ähnlichkeit der Behandlung mit Medikamenten analysiert. Zu diesem Zweck haben wir die Patienten nach verschiedenen Annahmen über die Medikamenteneinnahme gruppiert. Hierfür haben wir die Methode zur Berechnung der Kosten angewendet. Die Kosten werden für eine Reihe von K-Werten dar. In diesem Fall k ist die Anzahl von der Gruppen, was auch Clustern genannt wird. Die Kosten sind die Summe aller Unterschiede zwischen den Clustern. Die _Abbildung 5_ zeigt, dass die optimale Anzahl der Cluster 3 ist.
+Als Pharmaunternehmen interessiert uns vor Allem die Analyse der Medikation der unterschiedlichen Patienten. Wir haben die Brustkrebspatienten (_Malignant neoplasm of breast_) ausgewählt und die Ähnlichkeit der Behandlung mit Medikamenten analysiert. Zu diesem Zweck haben wir die Patienten nach verschiedenen Annahmen über die Medikamenteneinnahme gruppiert. Hierfür haben wir die Methode zur Berechnung der Kosten angewendet. Die Kosten werden für eine Reihe von K-Werten dar. In diesem Fall k ist die Anzahl von der Gruppen, was auch Clustern genannt wird. Die Kosten sind die Summe aller Unterschiede zwischen den Clustern. Die _Abbildung 5_ zeigt, dass die optimale Anzahl der Cluster 3 ist.
 
 <img width="520" alt="image" src="https://user-images.githubusercontent.com/38420485/179988488-ddaae5e7-11e9-47b0-8a2a-fa70a11fb141.png">
 
