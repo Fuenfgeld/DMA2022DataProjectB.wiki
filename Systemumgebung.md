@@ -14,7 +14,7 @@ Zu den verwendeten Programmiersprachen gehört zum eine [Python](https://docs.py
 
 ### 1. Cloud Deployment
 
-Um die Datenanalyse durchzuführen kann die Datei  [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) manuell ausgeführt werden. Dies führt zu einer automatisierten Installierung aller benögtigten Softwareabhängigkeite wozu auch die Initialisierung der Sqlite Datenbank Breast Cancer und der zugehörigen [Dateninhalte](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) gehört. Eine ausführliche Beschreibung der erstellten Datenbanktabellen und deren Schemata findet sich auf der Wiki-Seite [Datenbanktabellen](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen). Das erstellte Datenmodell ist unter der Wiki-Seite [Brustkrebsdatenmodell ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) vorzufinden.
+Um die Datenanalyse durchzuführen kann die Datei  [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Analysis.ipynb) manuell ausgeführt werden. Dies führt zu einer automatisierten Installierung aller benögtigten Softwareabhängigkeite wozu auch die Initialisierung der Sqlite Datenbank Breast Cancer und der zugehörigen Dateninhalte gehört. Das erstellte Datenmodell ist unter der Wiki-Seite [Brustkrebsdatenmodell ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) vorzufinden.
 
 ### 2. Lokales Deployment
 
@@ -22,12 +22,13 @@ Um das Projekt lokal zu Initialisieren wird empfohlen einen Ordner lokal zu erst
 Nach Ausführung des Befehls sollte sich die Projektstrukturs aus dem [DMA2022DataProjectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) lokal auf dem Rechner wiederfinden.
 
 ## Abhängigkeiten
-
-- Python >= 3.7
-- sqlite3 = 1.3.5
-- pandas = 1.3.5
-- matplotlib = 3.2.2
-- seaborn = 0.11.2
-- scikit-learn = 1.0.2
-- kmodes = 0.12.1
-- plotly = 5.5.0
+| Bibliothek  | Version     | Beschreibung|
+| ----------- | ----------- |-------------|
+| Python      | => 3.7      |             |
+| sqlite3     | 1.3.5       | Datenbank            |   
+| pandas      | 1.3.5       | Datenanalyse            |
+| matplotlib  | 3.2.2       | Visualisierung           |   
+| seaborn     | 0.11.2      | Visualisierung           |
+| scikit-learn     | 1.0.2       | Machine Learning           |   
+| kmodes      | 0.12.1      |  Clustering          |
+| plotly     | 5.5.0       | Visualisierung           |
