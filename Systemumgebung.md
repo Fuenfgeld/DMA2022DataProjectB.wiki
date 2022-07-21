@@ -4,7 +4,7 @@ Die Daten werden in Google Drive im Ordner [Brustkrebs Daten](https://drive.goog
 
 ## Codeverwaltung
 
-Der implementierte Code wird zentral auf dem Github-Repositorium [DMA2022PojectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) verwaltet und ist öffentlich zugänglich. Die Ordnerstruktur unterteilt sich in einen zentralen Ordner [Testing](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/Testing) zur Versionierungsveraltung von automatisierten Unittest, implementiert in der Programmiersprache Python. Weiterhin findet sich in dem Ordner [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/Daten_schema) der zentrale Ablageort für das ER-Diagramm der Datenbank BreastCancer, realisiert durch ein [Sqlite DBMS](https://www.sqlite.org/index.html).
+Der implementierte Code wird zentral auf dem Github-Repositorium [DMA2022PojectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) verwaltet und ist öffentlich zugänglich. Die Ordnerstruktur unterteilt sich in einen zentralen Ordner [Testing](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/Testing) zur Versionierungsverwaltung von automatisierten Unittest, implementiert in der Programmiersprache Python. Weiterhin findet sich in dem Ordner [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/Daten_schema) der zentrale Ablageort für das ER-Diagramm der Datenbank BreastCancer, realisiert durch ein [Sqlite DBMS](https://www.sqlite.org/index.html).
 
 ## Programmiersprachen
 
