@@ -15,7 +15,7 @@ Die untenstehende Grafik zeigt die verschiedene Erkrankungen, mit der entspreche
 _Abbildung 1: Anzahl der Patienten, gruppiert nach ihrer Erkrankung/ihrem Zustand_
 ***
 
-Für unsere Studie ist es wichtig zu wissen, wie die Patienten mit verschiedenen Erkrankungen behandelt werden. Die nächsten zwei Abbildungen zeigen, dass Patienten mit unterschiedlichen Krankheiten auch unterschiedlichen Verfahren unterzogen wurden, was aus medizinischer Sicht logisch ist. Im Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Analysis.ipynb) sind weitere Grafiken über die Verfahren, Beobachtung und die Gabe von Medikamenten bei verschiedenen Krankheiten dargestellt.   
+Für unsere Studie ist es wichtig zu wissen, wie die Patienten mit verschiedenen Erkrankungen behandelt werden. Die nächsten zwei Abbildungen zeigen, dass Patienten mit unterschiedlichen Krankheiten auch unterschiedlichen Verfahren unterzogen wurden, was aus medizinischer Sicht logisch ist. Im Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Analysis.ipynb) sind weitere Grafiken über die Verfahren, Beobachtung und die Gabe von Medikamenten bei verschiedenen Krankheiten dargestellt.   
 
 ![image](https://user-images.githubusercontent.com/38420485/179816970-551cce15-236b-4031-bdde-f10c084f5408.png)
 
