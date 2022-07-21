@@ -6,7 +6,7 @@ In Rahmen der Mastervorlesung _Datenmanagement und Archivierung im Umfeld der Me
 
 # Forschungsergebnisse
 
-Die Daten, die wir vom dem Krebszentrum erhalten haben, erfolgte nach dem [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) die Erstellung des Datenmodelles in der öffentlichen Datenbank. In diesem Datensatz erfolgten zunächst eine deskriptive Analysen. Diese ist in dem Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Analysis.ipynb) zu finden.
+Die Daten, die wir vom dem Krebszentrum erhalten haben, erfolgte nach dem [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) die Erstellung des Datenmodelles in der öffentlichen Datenbank. In diesem Datensatz erfolgten zunächst eine deskriptive Analysen. Diese ist in dem Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Analysis.ipynb) zu finden.
 
 Die Grafik zeigt die verschiedene Erkrankungen, mit der Patientenanzahl entsprechend. In unseren Daten haben wir acht verschiedenen Krankheiten/Zuständen: _Atrial Fibrillation, Cardiac Arrest, Coronary Heart Disease, History of cardiac arrest (situation), History of myocardial infarction (situation), Malignant neoplasm of breast (disorder), Myocardial Infarction_ und  _Stroke_.
 
