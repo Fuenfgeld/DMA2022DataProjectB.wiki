@@ -1,6 +1,6 @@
 ## Datenverwaltung
 
-Die Daten werden innerhalb des Github-Projektes [DMA2022PojectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) festgehalten und sind öffentlich zugänglich. In dem Ordner [BreastCancerData](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) ist die Datengrundlage für die [Datenbanktabellen]([Datenabnktabellen] (https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenbanktabellen)) vorzufinden. Weitere Informationen zur Datenstruktur finden sich auf der Seite [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten)
+Die Daten werden innerhalb des Github-Projektes [DMA2022PojectB](https://github.com/Fuenfgeld/DMA2022DataProjectB) festgehalten und sind öffentlich zugänglich. In dem Ordner [BreastCancerData](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) ist die Datengrundlage für das [Datenmodell  ](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten)vorzufinden. Weitere Informationen zur Datenstruktur finden sich auf der Seite [Modell der Brustkrebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten)
 
 ## Codeverwaltung
 
