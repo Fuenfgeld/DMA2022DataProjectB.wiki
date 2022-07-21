@@ -46,13 +46,13 @@ _Abbildung 5_ zeigt, dass die optimale Anzahl an Clustern 3 ist.
 
 <img width="520" alt="image" src="https://user-images.githubusercontent.com/38420485/179988488-ddaae5e7-11e9-47b0-8a2a-fa70a11fb141.png">
 
-_Abbildung 5: Kosten in Abhängigkeit von der Anzahl der Cluster_
+_Abbildung 5: Kosten in Abhängigkeit von der Clusteranzahl_
 
 Mit dem [k-means clustering](https://de.wikipedia.org/wiki/K-Means-Algorithmus) teilen wir die Patienten in 3 Cluster auf. Nach der Analyse der Medikamentengabe mittels k-means-Clustering, wird ersichtlich, wie in _Abbildung 6_ dargestellt, dass lediglich zwei Cluster mehrere Patienten beinhalten, der dritte Cluster enthält nur einen Patienten der einen Ausreißer darstellt. Daraus lässt sich ableiten, dass die Patienten in zwei Gruppen aufgeteilt werden konnten, die jeweils ähnliche Medikationen erhalten. Dies deutet auf eine Korrelation zwischen den Behandlungen hin.
 
 <img width="904" alt="image" src="https://user-images.githubusercontent.com/38420485/179947276-a2f25a7d-f55b-4869-88be-9ab56ba1d10f.png">
 
-_Abbildung 6: Darstellung der Clustern mit Blick auf die Medikamente_
+_Abbildung 6: Darstellung der Clustern hinsichtlich der Medikamentengabe_
 
 
 Somit lässt sich zusammenfassend sagen, dass die Forschungsfrage positiv beantwortet werden kann. Nach Analyse der Medikamentengabe, kann attestiert werden, dass Pateienten mit gleichem oder vergleichbarem Krankheitszustand die gleiche Medikation erhielten. Diese gilt zumindest für Patienten mit Brustkrebserkrankungen.
