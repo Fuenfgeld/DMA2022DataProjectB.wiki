@@ -8,7 +8,7 @@ Der ETL-Prozess wurde mit folgenden Schritten ausgeführt:
 4. Durchführung der notwendigen Schritten zur Transformation der Daten in das Sternschema.
 <br>
 
-             ![](https://www.itwissen.info/lex-images/ETL-Prozess-Extraktion-Transformation-Ladung.png)
+![](https://www.itwissen.info/lex-images/ETL-Prozess-Extraktion-Transformation-Ladung.png)
 
 # Dokumentation der Schritte zur Erstellung des Datenschemas
 
