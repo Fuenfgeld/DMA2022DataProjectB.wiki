@@ -51,7 +51,7 @@ Die Daten, die wir vom Krebszentrum erhalten haben, befinden sich in Google Driv
 
 Die Qualität der Daten wurde im Abschnitt [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Datenqualität) untersucht. Die Beschreibung der Daten und der Abhängigkeit findet sich im Abschnitt [Modell der Krebsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Modell-der-Brustkrebsdaten) wieder.
 
-Die Daten der ausgewählten Tabellen werden mithilfe von SQLite in eine Datenbank für die weitere Analyse geladen. Alle durchgeführten Schritte sind im folgenden Notebook [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb) enthalten. 
+Die Daten der ausgewählten Tabellen werden mithilfe von SQLite in eine Datenbank für die weitere Analyse geladen. Alle durchgeführten Schritte sind im folgenden Notebook [Transform.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Transform.ipynb) enthalten. 
 
 Alle Datentransformationen sind im Abschnitt [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/ETL-Prozess) beschrieben. 
 
@@ -60,10 +60,10 @@ Die Risikoanalyse ist im Abschnitt [Datenschutzfolgeabschätzung](https://github
 
 ### 3.2. Datenspeicherung und Datenzugriff
  
-Die Datenspeicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive bzw. im [Github-Repo](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/BreastCancerData) abgelegt sind.
+Die Datenspeicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die auf Google-Drive.
  
 Den Schreibzugriff auf die Shared-Drive Funktionen erhalten lediglich die Mitglieder der Studie.
-Nach erfolgreichem ETL-Vorgang erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einem Google-Drive-Ordner/Github.
+Nach erfolgreichem ETL-Vorgang erfolgt die Ablage der entstandenen Data Warehouse[1] Datenbank in einem Google-Drive-Ordner.
 
 Die Daten sind eindeutig identifizierbar.
 
