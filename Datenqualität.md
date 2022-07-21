@@ -13,7 +13,7 @@ Um die Tabellen etwas näher zu beleuchten wurden die Daten inspiziert und gepr�
 
 Die Prüfung der Tabellen auf ungültige Werte hat folgendes ergeben: 
 
-![](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Datenpruefung/ung%C3%BCltige%20Werte.png)
+<img width="1478" alt="image" src="https://user-images.githubusercontent.com/38420485/180282339-a27d9761-5d00-43c8-951c-5560150d7593.png">
 
 Man sieht, dass viele Spalten ungültige Werte enthalten, dies muss bei der Auswertung berücksichtigt werden.
 
@@ -30,7 +30,7 @@ Um die Daten tiefergehend zu untersuchen, wurde noch geprüft welche Variablen i
 
 Das Ergebnis kann man hier sehen: 
 
-![](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Datenpruefung/Duplikate.png)
+<img width="1092" alt="image" src="https://user-images.githubusercontent.com/38420485/180282046-7caf2242-d5bb-462a-b908-c0e092fa871b.png">
 
 
 # Ausreißer identifizieren
@@ -39,7 +39,7 @@ Im Zuge der Studie der Krebsdaten, sollten auch Ausreißer identifiziert werden.
 
 Die untenstehende Grafik zeigt die Verteilung und Ausreißer in der Spalte _TOTALCOST_:
 
-![](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Datenpruefung/Ausrei%C3%9Fer.png)
+<img width="1093" alt="image" src="https://user-images.githubusercontent.com/38420485/180281721-ea09fc91-6004-4f3b-80eb-4d63202109ed.png">
 
 
 ## Schlussfolgerung
