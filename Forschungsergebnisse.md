@@ -48,7 +48,7 @@ _Abbildung 5_ zeigt, dass die optimale Anzahl an Clustern 3 ist.
 
 _Abbildung 5: Kosten in Abhängigkeit von der Anzahl der Cluster_
 
-Mit dem [k-means clustering](https://de.wikipedia.org/wiki/K-Means-Algorithmus) teilen wir die Patienten in 3 Cluster auf. Nach der Analyse der Medikamentengabe mittels k-means-Clustering, wird ersichtlich, wie in _Abbildung 6_ dargestellt, dass lediglich zwei Cluster mehrere Patienten beinhalten, der dritte Cluster enthält nur einen Patienten der einen Ausreißer darstellt. Daraus folgt, dass die Patienten in zwei Gruppen aufgeteilt werden konnten, was auf eine Korrelation zwischen den Behandlungen hindeutet.
+Mit dem [k-means clustering](https://de.wikipedia.org/wiki/K-Means-Algorithmus) teilen wir die Patienten in 3 Cluster auf. Nach der Analyse der Medikamentengabe mittels k-means-Clustering, wird ersichtlich, wie in _Abbildung 6_ dargestellt, dass lediglich zwei Cluster mehrere Patienten beinhalten, der dritte Cluster enthält nur einen Patienten der einen Ausreißer darstellt. Daraus lässt sich ableiten, dass die Patienten in zwei Gruppen aufgeteilt werden konnten, die jeweils ähnliche Medikationen erhalten. Dies deutet auf eine Korrelation zwischen den Behandlungen hin.
 
 <img width="904" alt="image" src="https://user-images.githubusercontent.com/38420485/179947276-a2f25a7d-f55b-4869-88be-9ab56ba1d10f.png">
 
