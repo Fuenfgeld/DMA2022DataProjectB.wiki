@@ -54,4 +54,5 @@ Mit dem [k-means clustering](https://de.wikipedia.org/wiki/K-Means-Algorithmus) 
 
 _Abbildung 6: Darstellung der Clustern mit Blick auf die Medikamente_
 
-Wir haben die Patienten auf die Ähnlichkeit der Behandlung mit Medikamenten analysiert und festgestellt, dass die Patienten gleiche Medikamenten mit gleichem Erkrankungsstand angenommen haben. Dies haben wir mit den Patienten, die _Malignant neoplasm of breast_ als Erkrankung haben.
+
+Somit lässt sich zusammenfassend sagen, dass die Forschungsfrage positiv beantwortet werden kann. Nach Analyse der Medikamentengabe, kann attestiert werden, dass Pateienten mit gleichem oder vergleichbarem Krankheitszustand die gleiche Medikation erhielten. Diese Prüfung erfolgte für Patienten mit Brustkrebserkrankungen.
