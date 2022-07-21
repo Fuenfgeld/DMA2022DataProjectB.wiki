@@ -37,7 +37,7 @@ Die ausgewählten *.csv Dateien werden in eine SQLite-Datenbank geladen. Die Ent
 
 ## SQL-Code
 
-Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich im folgenden Notebook: [BreastCancer.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/BreastCancer.ipynb)
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich im folgenden Notebook: [Transform.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Code/Transform.ipynb) 
 
 ## Datentypen und Schlüsselbeziehungen
 
