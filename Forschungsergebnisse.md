@@ -15,23 +15,24 @@ Die untenstehende Grafik zeigt die verschiedene Erkrankungen, mit der entspreche
 _Abbildung 1: Anzahl der Patienten, gruppiert nach ihrer Erkrankung/ihrem Zustand_
 ***
 
-Für unsere Studie ist es wichtig zu wissen, wie die Patienten mit verschiedenen Erkrankungen behandelt werden. Die nächsten zwei Abbildungen zeigen, dass die Patienten mit verschiedenen Krankheiten auch unterschiedliche Prozeduren erhalten, was aus dem medizinischen sieht logisch ist. In dem Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Analysis.ipynb) sind weitere Grafiken über die Prozeduren, Beobachtung und die Anhabe von Medikamenten bei verschiedenen Krankheiten dargestellt.   
+Für unsere Studie ist es wichtig zu wissen, wie die Patienten mit verschiedenen Erkrankungen behandelt werden. Die nächsten zwei Abbildungen zeigen, dass Patienten mit unterschiedlichen Krankheiten auch unterschiedlichen Verfahren unterzogen wurden, was aus medizinischer Sicht logisch ist. Im Notebook [Analysis.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/Analysis.ipynb) sind weitere Grafiken über die Verfahren, Beobachtung und die Gabe von Medikamenten bei verschiedenen Krankheiten dargestellt.   
 
 ![image](https://user-images.githubusercontent.com/38420485/179816970-551cce15-236b-4031-bdde-f10c084f5408.png)
 
-_Abbildung 2: Durchgeführte Prozeduren bei der Erkrankung Malignant neoplasm of breast_
+_Abbildung 2: Durchgeführte Verfahren bei *Brustkrebs* (Malignant neoplasm of breast)_
 
 ![image](https://user-images.githubusercontent.com/38420485/179817682-7174f735-f4e4-436c-b905-512b396e2efc.png)
 
-_Abbildung 3: Durchgeführte Prozeduren bei der Erkrankung Coronary Heart Disease_
+_Abbildung 3: Durchgeführte Verfahren bei *koronaren Herzkrankheiten* (Coronary Heart Disease)_
 
 ***
 
-Wir betrachten näher die Patienten, die als Krankheit Malignant neoplasm of breast haben. Wir wollen wissen, welche Zusammenhänge diese Patienten bei der Behandlungen haben.
+Nun betrachten wir, an Brustkrebs erkrankte Patienten etwas näher. Uns interessiert in welchem Zusammenhang die Behandlungen der Patienten zueinander stehen. 
+
 
 ![image](https://user-images.githubusercontent.com/38420485/179843679-1b3a0063-8332-4c87-a341-9da358f57958.png)
 
-_Abbildung 4: Balkendiagramm über die Medikamente, die Patienten mit der Erkrankung Malignant neoplasm of breast erhalten haben_
+_Abbildung 4: Balkendiagramm über die Medikamentengabe an Brustkrebspatienten_
 
 
 ***
