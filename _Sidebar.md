@@ -20,3 +20,5 @@
   * [Mappingtabelle patient_careplans](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-patient_careplans)
   * [Mappingtabelle Gesamt](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/mapping-table-Gesamt)
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Forschungsergebnisse)
+* [Archivierung](https://github.com/Fuenfgeld/DMA2022DataProjectB/wiki/Archivierung)
+
