@@ -41,7 +41,7 @@ Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden 
 
 ## Datentypen und Schlüsselbeziehungen
 
-Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.com/Fuenfgeld/DMA2022DataProjectB/blob/main/sqliteDatabaseUnitTest.py), dass alle Daten der *.csv Dateien in die Datenbank eingetragen werden. Alle Attribute in jeder Tabelle werden untersucht, um einen sinnvollen Datentypen dafür auszuwählen. Alle Tabellen haben eine Verbindung zur Tabelle _patients_ durch das Attribut patients_ID.
+Verschiedene Maßnahmen werden sicherstellen, z.B. [Unit Tests](https://github.com/Fuenfgeld/DMA2022DataProjectB/tree/main/Testing), dass alle Daten der *.csv Dateien in die Datenbank eingetragen werden. Alle Attribute in jeder Tabelle werden untersucht, um einen sinnvollen Datentypen dafür auszuwählen. Alle Tabellen haben eine Verbindung zur Tabelle _patients_ durch das Attribut patients_ID.
 
 ## Detaillierte Informationen über die einzelnen Tabellen
 
